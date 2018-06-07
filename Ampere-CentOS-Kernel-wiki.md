@@ -148,7 +148,6 @@ ul
 	{margin-bottom:0in;}
 -->
 
-
 </head>
 
 <body lang=EN-US link=blue vlink=purple>
@@ -168,12 +167,13 @@ assist developers in porting their kernels to have the same features as
 required to support Ampere eMag SoC’s.</p>
 
 <p class=MsoNormal>This document assumes a kernel version of 4.11 or higher.
-The stock kernel 4.11 is located here <a
+The stock kernel 4.11 is located here <u><span style='color:blue'><a
 href="https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tag/?h=v4.11"><span
-style='color:blue'>https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tag/?h=v4.11</span></a>.</p>
+style='color:blue'>https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tag/?h=v4.11</span></a></span></u>.</p>
 
 <p class=MsoNormal>For any question, please contact Ampere eMag support team at
-<a href="mailto:support@amperecomputing.com"><span style='color:blue'>support@amperecomputing.com</span></a>.</p>
+<u><span style='color:blue'><a href="mailto:support@amperecomputing.com"><span
+style='color:blue'>support@amperecomputing.com</span></a></span></u>.</p>
 
 <h1><a name="_Toc511918939">Ampere Kernel Features</a></h1>
 
@@ -208,8 +208,9 @@ CentOS, and Oracle Linux.</p>
   solid #F79646 1.0pt;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
   padding:0in 5.4pt 0in 5.4pt;height:27.85pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><a href="https://github.com/AmpereComputing/ampere-centos-kernel"><span
-  style='color:blue'>https://github.com/AmpereComputing/ampere-centos-kernel</span></a></p>
+  normal'><u><span style='color:blue'><a
+  href="https://github.com/AmpereComputing/ampere-centos-kernel"><span
+  style='color:blue'>https://github.com/AmpereComputing/ampere-centos-kernel</span></a></span></u></p>
   </td>
   <td width=380 valign=top style='width:284.8pt;border-top:none;border-left:
   none;border-bottom:solid black 1.0pt;border-right:solid #F79646 1.0pt;
@@ -223,8 +224,9 @@ CentOS, and Oracle Linux.</p>
   solid #F79646 1.0pt;border-bottom:solid #F79646 1.0pt;border-right:solid black 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><a href="https://github.com/AmpereComputing/ampere-centos-build"><span
-  style='color:blue'>https://github.com/AmpereComputing/ampere-centos-build</span></a></p>
+  normal'><u><span style='color:blue'><a
+  href="https://github.com/AmpereComputing/ampere-centos-build"><span
+  style='color:blue'>https://github.com/AmpereComputing/ampere-centos-build</span></a></span></u></p>
   </td>
   <td width=380 valign=top style='width:284.8pt;border-top:none;border-left:
   none;border-bottom:solid #F79646 1.0pt;border-right:solid #F79646 1.0pt;
@@ -992,46 +994,72 @@ SoC to power off the system.</p>
 <p class=MsoNormal>This patch is required to properly support PCIe in Ampere
 eMag SoC.</p>
 
-<table class=a6 border=1 cellspacing=0 cellpadding=0 width=635
+<table class=MsoNormalTable border=1 cellspacing=0 cellpadding=0 width=635
  style='border-collapse:collapse;border:none'>
  <tr>
   <td width=72 valign=top style='width:.75in;border-top:#F79646;border-left:
   #F79646;border-bottom:black;border-right:black;border-style:solid;border-width:
-  1.0pt;background:#F79646;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='font-size:10.0pt;color:white'>Accepted Kernel</span></p>
+  1.0pt;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal><span style='font-size:10.0pt;line-height:115%'>Accepted
+  Kernel</span></p>
   </td>
   <td width=72 valign=top style='width:.75in;border-top:solid #F79646 1.0pt;
   border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
-  background:#F79646;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='font-size:10.0pt;color:white'>Hash Tag</span></p>
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal><span style='font-size:10.0pt;line-height:115%'>Hash Tag</span></p>
   </td>
   <td width=491 valign=top style='width:368.6pt;border-top:solid #F79646 1.0pt;
   border-left:none;border-bottom:solid black 1.0pt;border-right:solid #F79646 1.0pt;
-  background:#F79646;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='font-size:10.0pt;color:white'>Subject</span></p>
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal><span style='font-size:10.0pt;line-height:115%'>Subject</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal>4.13</p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal>44068b5</p>
+  </td>
+  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid #F79646 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal>BACKPORT: PCI: Add ACS quirk for APM X-Gene devices</p>
+  </td>
+ </tr>
+ <tr>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal>4.17</p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal>b07b307</p>
+  </td>
+  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid #F79646 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal>BACKPORT: PCI: Add ACS quirk for Ampere root ports</p>
   </td>
  </tr>
  <tr>
   <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid #F79646 1.0pt;border-right:solid black 1.0pt;padding:
   0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>4.13</p>
+  <p class=MsoNormal>N/A</p>
   </td>
   <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
   border-bottom:solid #F79646 1.0pt;border-right:solid black 1.0pt;padding:
   0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>44068b5</p>
+  <p class=MsoNormal>280bb22</p>
   </td>
   <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
   none;border-bottom:solid #F79646 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>BACKPORT: PCI: Add ACS quirk for APM X-Gene devices</p>
+  <p class=MsoNormal>BACKPORT: PM / core: fix deferred probe breaking suspend
+  resume order</p>
   </td>
  </tr>
 </table>
@@ -1099,8 +1127,8 @@ subsystem which has more than 42 bit addressing.</p>
   none;border-bottom:solid black 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>BACKPORT: ACPI: Make acpi_dev_get_resources()
-  method agnostic</span></p>
+  normal'><span style='color:black'>BACKPORT: ACPI: Make
+  acpi_dev_get_resources() method agnostic</span></p>
   </td>
  </tr>
  <tr>
@@ -1279,10 +1307,10 @@ virtual environment for Ampere eMag SoC’s.</p>
 
 <p class=MsoNormal>&nbsp;</p>
 
-<p class=MsoNormal>This patch is required to support multiple PCIe cards that require
-lot of contiguous memory. Otherwise, one or more PCIe driver will fail to load.
-This patch is only applicable to this version of the kernel. More recent
-version of the kernel does not have this issue.</p>
+<p class=MsoNormal>This patch is required to support multiple PCIe cards that
+require lot of contiguous memory. Otherwise, one or more PCIe driver will fail
+to load. This patch is only applicable to this version of the kernel. More
+recent version of the kernel does not have this issue.</p>
 
 <table class=a9 border=1 cellspacing=0 cellpadding=0 width=635
  style='border-collapse:collapse;border:none'>
@@ -2165,8 +2193,8 @@ kernel.</p>
   none;border-bottom:solid black 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>NOUPSTREAM: arm64:ilp32: support core dump
-  generation for ILP32</span></p>
+  normal'><span style='color:black'>NOUPSTREAM: arm64:ilp32: support core dump generation
+  for ILP32</span></p>
   </td>
  </tr>
  <tr>
@@ -2285,8 +2313,8 @@ kernel.</p>
   none;border-bottom:solid black 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>NOUPSTREAM: arm64:ilp32: use non-compat
-  syscall names for ILP32 as for LP64</span></p>
+  normal'><span style='color:black'>NOUPSTREAM: arm64:ilp32: use non-compat syscall
+  names for ILP32 as for LP64</span></p>
   </td>
  </tr>
  <tr>
