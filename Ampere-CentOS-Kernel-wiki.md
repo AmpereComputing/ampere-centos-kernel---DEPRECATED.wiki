@@ -1792,7 +1792,7 @@ They are not required for Ampere eMag SoC’s.</p>
 <h2><a name="_Toc511918951">Led</a></h2>
 
 <p class=MsoNormal>This patch is only applicable for X-Gene SoC v1 and v2. It
-is not required for Ampere Copmuting SoC’s.</p>
+is not required for Ampere Computing SoC’s.</p>
 
 <table class=af border=1 cellspacing=0 cellpadding=0 width=635
  style='border-collapse:collapse;border:none'>
@@ -1838,7 +1838,56 @@ is not required for Ampere Copmuting SoC’s.</p>
  </tr>
 </table>
 
-<h2><a name="_Toc511918952">Ethernet</a></h2>
+<h2><a name="_Toc511918952">PMU</a></h2>
+
+<p class=MsoNormal><a name="_Hlk516660059">This patch is only applicable for
+Ampere Computing SoC’s.</a></p>
+
+<table class=af border=1 cellspacing=0 cellpadding=0 width=635
+ style='border-collapse:collapse;border:none'>
+ <tr>
+  <td width=72 valign=top style='width:.75in;border-top:#F79646;border-left:
+  #F79646;border-bottom:black;border-right:black;border-style:solid;border-width:
+  1.0pt;background:#F79646;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'><span style='font-size:10.0pt;color:white'>Accepted Kernel</span></p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:solid #F79646 1.0pt;
+  border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  background:#F79646;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'><span style='font-size:10.0pt;color:white'>Hash Tag</span></p>
+  </td>
+  <td width=491 valign=top style='width:368.6pt;border-top:solid #F79646 1.0pt;
+  border-left:none;border-bottom:solid black 1.0pt;border-right:solid #F79646 1.0pt;
+  background:#F79646;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'><span style='font-size:10.0pt;color:white'>Subject</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  border-bottom:solid #F79646 1.0pt;border-right:solid black 1.0pt;padding:
+  0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>N/A</p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  border-bottom:solid #F79646 1.0pt;border-right:solid black 1.0pt;padding:
+  0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>eee1a94</p>
+  </td>
+  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
+  none;border-bottom:solid #F79646 1.0pt;border-right:solid #F79646 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>BACKPORT: perf: xgene: Fix IOB SLOW PMU parser error</p>
+  </td>
+ </tr>
+</table>
+
+<h2>Ethernet</h2>
 
 <p class=MsoNormal>These Ethernet patches are required only for X-Gene SoC v1
 and v2. They are not applicable for Ampere SoC’s.</p>
@@ -2193,8 +2242,8 @@ kernel.</p>
   none;border-bottom:solid black 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>NOUPSTREAM: arm64:ilp32: support core dump generation
-  for ILP32</span></p>
+  normal'><span style='color:black'>NOUPSTREAM: arm64:ilp32: support core dump
+  generation for ILP32</span></p>
   </td>
  </tr>
  <tr>
@@ -2313,8 +2362,8 @@ kernel.</p>
   none;border-bottom:solid black 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>NOUPSTREAM: arm64:ilp32: use non-compat syscall
-  names for ILP32 as for LP64</span></p>
+  normal'><span style='color:black'>NOUPSTREAM: arm64:ilp32: use non-compat
+  syscall names for ILP32 as for LP64</span></p>
   </td>
  </tr>
  <tr>
@@ -2614,8 +2663,7 @@ processors. These patches provide optimization for Ampere processors.</p>
 
 <p class=MsoNormal>&nbsp;</p>
 
-<p class=MsoNormal>These patches are required for compilation with Ampere GCC
-compiler.</p>
+<p class=MsoNormal>These patches are required for compilation with Ampere GCC compiler.</p>
 
 <table class=af3 border=1 cellspacing=0 cellpadding=0 width=653
  style='border-collapse:collapse;border:none'>
