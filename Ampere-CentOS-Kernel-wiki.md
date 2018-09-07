@@ -210,7 +210,7 @@ ul
 <div class=WordSection1>
 
 <p class=MsoNormal align=center style='text-align:center'><span
-style='font-size:18.0pt;line-height:115%'><h1 align="center">Ampere eMAG Linux Kernel Porting
+style='font-size:18.0pt;line-height:115%'><h1 align="center"> Ampere eMAG Linux Kernel Porting
 Guide</h1></span></p>
 
 <h1><a name="_Toc517697715"></a><a name="_Toc511918938">Introduction</a></h1>
@@ -3257,6 +3257,13 @@ virtual environment for Ampere eMAG SoC’s.</p>
 
 <p class=MsoNormal>&nbsp;</p>
 
+<p class=MsoNormal>The supported ARMv8 recommended IMPLEMENTATION DEFINED
+events for the Ampere Computing eMAG core PMU are listed in this table - <span
+class=MsoHyperlink><a
+href="https://github.com/AmpereComputing/ampere-centos-kernel/blob/amp-centos-7.5-kernel/Documentation/arm64/eMAG-ARM-CoreImpDefined.pdf">https://github.com/AmpereComputing/ampere-centos-kernel/blob/amp-centos-7.5-kernel/Documentation/arm64/eMAG-ARM-CoreImpDefined.pdf</a></span></p>
+
+<h2>&nbsp;</h2>
+
 <h2>SATA</h2>
 
 <p class=MsoNormal>This patch is only applicable for Ampere Computing SoC’s.</p>
@@ -3531,8 +3538,8 @@ community. This is a port to support this version of the kernel.</p>
   none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>BACKPORT: ILP32: arm64: signal32: move ilp32
-  and aarch32 common code to separated file</span></p>
+  normal'><span style='color:black'>BACKPORT: ILP32: arm64: signal32: move
+  ilp32 and aarch32 common code to separated file</span></p>
   </td>
  </tr>
  <tr>
