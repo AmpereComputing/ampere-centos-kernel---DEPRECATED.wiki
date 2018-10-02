@@ -4,7 +4,6 @@
 <head>
 <meta http-equiv=Content-Type content="text/html; charset=windows-1252">
 <meta name=Generator content="Microsoft Word 15 (filtered)">
-
 <!--
  /* Font Definitions */
  @font-face
@@ -210,7 +209,7 @@ ul
 <div class=WordSection1>
 
 <p class=MsoNormal align=center style='text-align:center'><span
-style='font-size:18.0pt;line-height:115%'><h1 align="center"> Ampere eMAG Linux Kernel Porting
+style='font-size:18.0pt;line-height:115%'><h1 align="center">Ampere eMAG Linux Kernel Porting
 Guide</h1></span></p>
 
 <h1><a name="_Toc517697715"></a><a name="_Toc511918938">Introduction</a></h1>
@@ -232,8 +231,8 @@ style='color:blue'>support@amperecomputing.com</span></a></span></u>.</p>
 <h1><a name="_Toc517697716"></a><a name="_Toc511918939">Ampere Kernel Features</a></h1>
 
 <p class=MsoNormal>Majority of Ampere eMAG SoC features are already part of
-4.11 kernel or 4.14 kernel. There is no additional high level feature missing
-as of this writing.</p>
+4.11 kernel or 4.14 kernel. There is no additional high level feature missing as
+of this writing.</p>
 
 <h1><a name="_Toc517697717"></a><a name="_Toc511918940">Ampere SoC Kernel
 Repositories</a></h1>
@@ -1068,94 +1067,86 @@ to power off the system.</p>
 <p class=MsoNormal>This patch is required to properly support PCIe in Ampere eMAG
 SoC.</p>
 
-<table class=a5 border=1 cellspacing=0 cellpadding=0 width=635
+<table class=a7 border=1 cellspacing=0 cellpadding=0 width=635
  style='border-collapse:collapse;border:none'>
  <tr>
-  <td width=72 valign=top style='width:.75in;border:solid #F79646 1.0pt;
-  border-right:none;background:#F79646;padding:0in 5.4pt 0in 5.4pt'>
+  <td width=72 valign=top style='width:.75in;border-top:#F79646;border-left:
+  #F79646;border-bottom:windowtext;border-right:windowtext;border-style:solid;
+  border-width:1.0pt;background:#F79646;padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='font-size:10.0pt;color:white'>Accepted Kernel</span></p>
   </td>
   <td width=72 valign=top style='width:.75in;border-top:solid #F79646 1.0pt;
-  border-left:none;border-bottom:solid #F79646 1.0pt;border-right:none;
+  border-left:none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   background:#F79646;padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='font-size:10.0pt;color:white'>Hash Tag</span></p>
   </td>
-  <td width=491 valign=top style='width:368.6pt;border:solid #F79646 1.0pt;
-  border-left:none;background:#F79646;padding:0in 5.4pt 0in 5.4pt'>
+  <td width=491 valign=top style='width:368.6pt;border-top:solid #F79646 1.0pt;
+  border-left:none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  background:#F79646;padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='font-size:10.0pt;color:white'>Subject</span></p>
   </td>
  </tr>
-</table>
-
-<table class=MsoNormalTable border=1 cellspacing=0 cellpadding=0 width=635
- style='border-collapse:collapse;border:none'>
- <tr>
-  <td width=72 valign=top style='width:.75in;border-top:#F79646;border-left:
-  #F79646;border-bottom:black;border-right:black;border-style:solid;border-width:
-  1.0pt;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal><span style='font-size:10.0pt;line-height:115%'>Accepted
-  Kernel</span></p>
-  </td>
-  <td width=72 valign=top style='width:.75in;border-top:solid #F79646 1.0pt;
-  border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal><span style='font-size:10.0pt;line-height:115%'>Hash Tag</span></p>
-  </td>
-  <td width=491 valign=top style='width:368.6pt;border-top:solid #F79646 1.0pt;
-  border-left:none;border-bottom:solid black 1.0pt;border-right:solid #F79646 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal><span style='font-size:10.0pt;line-height:115%'>Subject</span></p>
-  </td>
- </tr>
  <tr>
   <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
-  border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal>4.13</p>
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>4.13</p>
   </td>
   <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
-  border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal>44068b5</p>
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>44068b5</p>
   </td>
   <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
-  none;border-bottom:solid black 1.0pt;border-right:solid #F79646 1.0pt;
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal>BACKPORT: PCI: Add ACS quirk for APM X-Gene devices</p>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>BACKPORT: PCI: Add ACS quirk for APM X-Gene devices</p>
   </td>
  </tr>
  <tr>
   <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
-  border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal>4.17</p>
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>4.17</p>
   </td>
   <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
-  border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal>b07b307</p>
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>b07b307</p>
   </td>
   <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
-  none;border-bottom:solid black 1.0pt;border-right:solid #F79646 1.0pt;
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal>BACKPORT: PCI: Add ACS quirk for Ampere root ports</p>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>BACKPORT: PCI: Add ACS quirk for Ampere root ports</p>
   </td>
  </tr>
  <tr>
   <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
-  border-bottom:solid #F79646 1.0pt;border-right:solid black 1.0pt;padding:
-  0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal>N/A</p>
+  border-bottom:solid #F79646 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>N/A</p>
   </td>
   <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
-  border-bottom:solid #F79646 1.0pt;border-right:solid black 1.0pt;padding:
-  0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal>280bb22</p>
+  border-bottom:solid #F79646 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>280bb22</p>
   </td>
   <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
   none;border-bottom:solid #F79646 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal>BACKPORT: PM / core: fix deferred probe breaking suspend
-  resume order</p>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>BACKPORT: PM / core: fix deferred probe breaking suspend resume order</p>
   </td>
  </tr>
 </table>
@@ -3168,19 +3159,19 @@ virtual environment for Ampere eMAG SoC’s.</p>
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>N/A</p>
+  normal'>4.14</p>
   </td>
   <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>426281d</p>
+  normal'>07ff323</p>
   </td>
   <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>BACKPORT: iommu: use the smallest DMA aperture to set dma_limit</p>
+  normal'>BACKPORT: iommu: enable bypass transaction caching for ARM SMMU 500</p>
   </td>
  </tr>
  <tr>
@@ -3188,19 +3179,20 @@ virtual environment for Ampere eMAG SoC’s.</p>
   border-bottom:solid #F79646 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>4.14</p>
+  normal'>N/A</p>
   </td>
   <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
   border-bottom:solid #F79646 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>07ff323</p>
+  normal'>4afdc85</p>
   </td>
   <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
   none;border-bottom:solid #F79646 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>BACKPORT: iommu: enable bypass transaction caching for ARM SMMU 500</p>
+  normal'>NOUPSTREAM: iommu: force IOMMU passthrough mode for Ampere eMAG
+  system</p>
   </td>
  </tr>
 </table>
@@ -3235,6 +3227,46 @@ virtual environment for Ampere eMAG SoC’s.</p>
  </tr>
  <tr>
   <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>N/A</p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>10960a0</p>
+  </td>
+  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>BACKPORT: perf: xgene: Fix IOB SLOW PMU parser error</p>
+  </td>
+ </tr>
+ <tr>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>N/A</p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>4c2479c</p>
+  </td>
+  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>arm64: Add recommended IMPLEMENTATION DEFINED eMAG PMU event codes</p>
+  </td>
+ </tr>
+ <tr>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid #F79646 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
@@ -3244,13 +3276,14 @@ virtual environment for Ampere eMAG SoC’s.</p>
   border-bottom:solid #F79646 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>10960a0</p>
+  normal'>3e66c54</p>
   </td>
   <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
   none;border-bottom:solid #F79646 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>BACKPORT: perf: xgene: Fix IOB SLOW PMU parser error</p>
+  normal'><span style='color:black'>BACKPORT: perf: xgene: Add CPU hotplug
+  support</span></p>
   </td>
  </tr>
 </table>
@@ -3292,22 +3325,105 @@ href="https://github.com/AmpereComputing/ampere-centos-kernel/blob/amp-centos-7.
  </tr>
  <tr>
   <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>4.18</p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>10018bc</p>
+  </td>
+  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>BACKPORT: ahci: Disable LPM on Lenovo 50 series laptops with a too
+  old BIOS</p>
+  </td>
+ </tr>
+ <tr>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>4.16</p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>fbfbcba</p>
+  </td>
+  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>BACKPORT: ACPI / bus: Introduce acpi_get_match_data() function</p>
+  </td>
+ </tr>
+ <tr>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>4.16</p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>aa41191</p>
+  </td>
+  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>BACKPORT: ACPI / bus: Remove checks in acpi_get_match_data()</p>
+  </td>
+ </tr>
+ <tr>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>4.16</p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>788f520</p>
+  </td>
+  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>BACKPORT: ACPI / bus: Rename acpi_get_match_data() to
+  acpi_device_get_match_data()</p>
+  </td>
+ </tr>
+ <tr>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid #F79646 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>N/A</p>
+  normal'>4.19</p>
   </td>
   <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
   border-bottom:solid #F79646 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>3d67294</p>
+  normal'>f37c437</p>
   </td>
   <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
   none;border-bottom:solid #F79646 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>NOUPSTREAM: Disable AHCI ALPM feature for eMAG SATA</p>
+  normal'>BACKPORT ata: Disable AHCI ALPM feature for Ampere Computing eMAG
+  SATA</p>
   </td>
  </tr>
 </table>
@@ -3360,6 +3476,120 @@ patch, LTP will fail.</p>
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>BACKPORT: sctp: verify size of a new chunk in _sctp_make_chunk()</p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<h2>Arm64</h2>
+
+<p class=MsoNormal>These patches are required to fix kernel soft lock up with
+read/write lock for Ampere eMAG SoC’s.</p>
+
+<table class=a5 border=1 cellspacing=0 cellpadding=0 width=635
+ style='border-collapse:collapse;border:none'>
+ <tr>
+  <td width=72 valign=top style='width:.75in;border-top:#F79646;border-left:
+  #F79646;border-bottom:windowtext;border-right:windowtext;border-style:solid;
+  border-width:1.0pt;background:#F79646;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'><span style='font-size:10.0pt;color:white'>Accepted Kernel</span></p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:solid #F79646 1.0pt;
+  border-left:none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  background:#F79646;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'><span style='font-size:10.0pt;color:white'>Hash Tag</span></p>
+  </td>
+  <td width=491 valign=top style='width:368.6pt;border-top:solid #F79646 1.0pt;
+  border-left:none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  background:#F79646;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'><span style='font-size:10.0pt;color:white'>Subject</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>4.18</p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>a5eb379</p>
+  </td>
+  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>BACKPORT: arm64: cmpwait: Clear event register before arming
+  exclusive monitor</p>
+  </td>
+ </tr>
+ <tr>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>4.19-rc1</p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>505eec7</p>
+  </td>
+  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>BACKPORT: arm64: barrier: Implement smp_cond_load_relaxed</p>
+  </td>
+ </tr>
+ <tr>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>4.19-rc1</p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>ed5d5a8</p>
+  </td>
+  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>BACKPORT: arm64: locking: Replace ticket lock implementation with
+  qspinlock</p>
+  </td>
+ </tr>
+ <tr>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  border-bottom:solid #F79646 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>4.19-rc1</p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  border-bottom:solid #F79646 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>d5fadca</p>
+  </td>
+  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
+  none;border-bottom:solid #F79646 1.0pt;border-right:solid #F79646 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>BACKPORT: arm64: kconfig: Ensure spinlock fastpaths are inlined if
+  !PREEMPT</p>
   </td>
  </tr>
 </table>
@@ -4064,7 +4294,7 @@ processors. These patches provide optimization for Ampere processors.</p>
 <p class=MsoNormal>These patches are required for compilation with Ampere GCC
 compiler.</p>
 
-<table class=af3 border=1 cellspacing=0 cellpadding=0 width=653
+<table class=af2 border=1 cellspacing=0 cellpadding=0 width=647
  style='border-collapse:collapse;border:none'>
  <tr>
   <td width=72 valign=top style='width:.75in;border-top:#F79646;border-left:
@@ -4079,7 +4309,7 @@ compiler.</p>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='font-size:10.0pt;color:white'>Hash Tag</span></p>
   </td>
-  <td width=509 valign=top style='width:382.1pt;border-top:solid #F79646 1.0pt;
+  <td width=503 valign=top style='width:377.6pt;border-top:solid #F79646 1.0pt;
   border-left:none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   background:#F79646;padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
@@ -4099,7 +4329,7 @@ compiler.</p>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='color:black'>789a9a5</span></p>
   </td>
-  <td width=509 valign=top style='width:382.1pt;border-top:none;border-left:
+  <td width=503 valign=top style='width:377.6pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
@@ -4120,12 +4350,32 @@ compiler.</p>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='color:black'>472a1b6</span></p>
   </td>
-  <td width=509 valign=top style='width:382.1pt;border-top:none;border-left:
+  <td width=503 valign=top style='width:377.6pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='color:black'>NOUPSTREAM: scripts: Fix compilation error
   when using Ampere native toolchain</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>N/A</p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>039d737</p>
+  </td>
+  <td width=503 valign=top style='width:377.6pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>NOUPSTREAM: scripts: Update Ampere native toolchain</p>
   </td>
  </tr>
  <tr>
@@ -4139,19 +4389,16 @@ compiler.</p>
   border-bottom:solid #F79646 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>039d737</span></p>
+  normal'><span style='color:black'>61f9663</span></p>
   </td>
-  <td width=509 valign=top style='width:382.1pt;border-top:none;border-left:
+  <td width=503 valign=top style='width:377.6pt;border-top:none;border-left:
   none;border-bottom:solid #F79646 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>NOUPSTREAM: scripts: Update Ampere native
-  toolchain</span></p>
+  normal'>NOUPSTREAM: scripts: Update Ampere native toolchain</p>
   </td>
  </tr>
 </table>
-
-<p class=MsoNormal>&nbsp;</p>
 
 <p class=MsoNormal>&nbsp;</p>
 
