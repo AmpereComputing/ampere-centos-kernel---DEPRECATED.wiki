@@ -20,6 +20,9 @@
 @font-face
 	{font-family:Georgia;
 	panose-1:2 4 5 2 5 4 5 2 3 3;}
+@font-face
+	{font-family:"Segoe UI";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
  /* Style Definitions */
  p.MsoNormal, li.MsoNormal, div.MsoNormal
 	{margin-top:0in;
@@ -136,6 +139,12 @@ pre
 	margin-bottom:.0001pt;
 	font-size:10.0pt;
 	font-family:"Courier New";}
+p.MsoAcetate, li.MsoAcetate, div.MsoAcetate
+	{mso-style-link:"Balloon Text Char";
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Segoe UI",sans-serif;}
 p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
 	{margin-top:0in;
 	margin-right:0in;
@@ -185,6 +194,10 @@ span.HTMLPreformattedChar
 	{mso-style-name:"HTML Preformatted Char";
 	mso-style-link:"HTML Preformatted";
 	font-family:"Courier New";}
+span.BalloonTextChar
+	{mso-style-name:"Balloon Text Char";
+	mso-style-link:"Balloon Text";
+	font-family:"Segoe UI",sans-serif;}
 .MsoChpDefault
 	{font-family:"Calibri",sans-serif;}
 .MsoPapDefault
@@ -215,10 +228,10 @@ Guide</h1></span></p>
 <h1><a name="_Toc517697715"></a><a name="_Toc511918938">Introduction</a></h1>
 
 <p class=MsoNormal>This guide provides information regarding Linux kernel
-features and patches that apply to Ampere eMAG SoC’s.  It provides a guideline
+features and patches that apply to Ampere eMAG SoC.  It provides a guideline
 regarding accepted, posting, and possible non-posted kernel patches that may
 assist developers in porting their kernels to have the same features as
-required to support Ampere eMAG SoC’s.</p>
+required to support Ampere eMAG SoC.</p>
 
 <p class=MsoNormal>This document assumes a kernel version of 4.11 or 4.14. The
 stock kernel is located here <span class=MsoHyperlink><a
@@ -231,15 +244,14 @@ style='color:blue'>support@amperecomputing.com</span></a></span></u>.</p>
 <h1><a name="_Toc517697716"></a><a name="_Toc511918939">Ampere Kernel Features</a></h1>
 
 <p class=MsoNormal>Majority of Ampere eMAG SoC features are already part of
-4.11 kernel or 4.14 kernel. There is no additional high level feature missing as
-of this writing.</p>
+4.11 kernel or 4.14 kernel. There is no additional high level feature missing
+as of this writing.</p>
 
 <h1><a name="_Toc517697717"></a><a name="_Toc511918940">Ampere SoC Kernel
 Repositories</a></h1>
 
-<p class=MsoNormal>The table below shows repositories for Ampere eMAG SoC’s
-kernel. Ampere eMAG SoC kernels are based on stock kernel from kernel.org,
-CentOS, and Oracle Linux.</p>
+<p class=MsoNormal>The table below shows repositories for Ampere eMAG SoC
+kernel. Ampere eMAG SoC kernels are based on stock kernel from CentOS.</p>
 
 <table class=a border=1 cellspacing=0 cellpadding=0 width=637 style='border-collapse:
  collapse;border:none'>
@@ -274,10 +286,10 @@ CentOS, and Oracle Linux.</p>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>- Branch amp-centos-7.4-kernel: CentOS kernel 4.11 for eMAG</p>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>- Branch amp-centos-7.5-kernel branch: CentOS kernel 4.14 for eMAG</p>
+  normal'>- Branch amp-centos-7.5-kernel: CentOS kernel 4.14 for eMAG</p>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>- Branch amp-centos-7.5-kernel-ilp32 branch: CentOS kernel 4.14 which
-  has ILP32 support to improve CPU performance for eMAG</p>
+  normal'>- Branch amp-centos-7.5-kernel-ilp32: CentOS kernel 4.14 which has ILP32
+  support to improve CPU performance for eMAG</p>
   </td>
  </tr>
  <tr>
@@ -311,7 +323,7 @@ Configuration</a></h1>
 <p class=MsoNormal>There is no Ampere eMAG SoC kernel specific configuration
 file. It relies on the default configuration. In general, the default will
 include all that is needed. You can confirm that all required drivers are
-included by cross check with the below table.</p>
+included by cross checking with the below table.</p>
 
 <table class=a0 border=1 cellspacing=0 cellpadding=0 width=638
  style='border-collapse:collapse;border:none'>
@@ -446,21 +458,6 @@ included by cross check with the below table.</p>
   solid #F79646 1.0pt;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>CONFIG_AHCI_XGENE</p>
-  </td>
-  <td width=377 valign=top style='width:283.05pt;border-top:none;border-left:
-  none;border-bottom:solid black 1.0pt;border-right:solid #F79646 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>This is only applicable to X-Gene v1 and v2. It does not apply to
-  X-Gene v3 or Ampere eMAG SoC’s.</p>
-  </td>
- </tr>
- <tr>
-  <td width=261 valign=top style='width:195.75pt;border-top:none;border-left:
-  solid #F79646 1.0pt;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>CONFIG_USB_DWC3</p>
   </td>
   <td width=377 valign=top style='width:283.05pt;border-top:none;border-left:
@@ -510,20 +507,6 @@ included by cross check with the below table.</p>
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>USB driver</p>
-  </td>
- </tr>
- <tr>
-  <td width=261 valign=top style='width:195.75pt;border-top:none;border-left:
-  solid #F79646 1.0pt;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>CONFIG_NET_XGENE_V3</p>
-  </td>
-  <td width=377 valign=top style='width:283.05pt;border-top:none;border-left:
-  none;border-bottom:solid black 1.0pt;border-right:solid #F79646 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>LoM driver for X-Gene v3 or Ampere eMAG SoC’s</p>
   </td>
  </tr>
  <tr>
@@ -584,46 +567,16 @@ included by cross check with the below table.</p>
  </tr>
  <tr>
   <td width=261 valign=top style='width:195.75pt;border-top:none;border-left:
-  solid #F79646 1.0pt;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  solid #F79646 1.0pt;border-bottom:solid #F79646 1.0pt;border-right:solid black 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>CONFIG_PCI</p>
   </td>
   <td width=377 valign=top style='width:283.05pt;border-top:none;border-left:
-  none;border-bottom:solid black 1.0pt;border-right:solid #F79646 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>General PCIe support</p>
-  </td>
- </tr>
- <tr>
-  <td width=261 valign=top style='width:195.75pt;border-top:none;border-left:
-  solid #F79646 1.0pt;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>CONFIG_PCI_XGENE</p>
-  </td>
-  <td width=377 valign=top style='width:283.05pt;border-top:none;border-left:
-  none;border-bottom:solid black 1.0pt;border-right:solid #F79646 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>This is only applicable to X-Gene v1 PCIe. It is not required for
-  X-Gene v2/v3 or Ampere eMAG SoC’s.</p>
-  </td>
- </tr>
- <tr>
-  <td width=261 valign=top style='width:195.75pt;border-top:none;border-left:
-  solid #F79646 1.0pt;border-bottom:solid #F79646 1.0pt;border-right:solid black 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>CONFIG_PCI_XGENE_MSI</p>
-  </td>
-  <td width=377 valign=top style='width:283.05pt;border-top:none;border-left:
   none;border-bottom:solid #F79646 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>This is only applicable to X-Gene v1 PCIe. It is not required for
-  X-Gene v2/v3 or Ampere eMAG SoC’s.</p>
+  normal'>General PCIe support</p>
   </td>
  </tr>
 </table>
@@ -631,9 +584,9 @@ included by cross check with the below table.</p>
 <h1><a name="_Toc517697719"></a><a name="_Toc511918942">Ampere Patches</a></h1>
 
 <p class=MsoNormal>This section describes all patches related to Ampere eMAG
-SoC’s. In general, all patches are targeted for upstream. The only exception is
+SoC. In general, all patches are targeted for upstream. The only exception is
 patch marked with “NOUPSTREAM”. These patches - with no intention to upstream -
-may have one or more of the follow reasons:</p>
+may have one or more of the following reasons:</p>
 
 <p class=MsoNormalCxSpMiddle style='margin-top:0in;margin-right:0in;margin-bottom:
 0in;margin-left:.5in;margin-bottom:.0001pt;text-indent:-.25in;border:none'><span
@@ -661,9 +614,9 @@ individual and have no overall benefit to all or to the maintainer</span></p>
 
 <p class=MsoNormal>Patches are separate into three categories – required,
 optional, and obsolete. Required patches are minimum patch required to have a
-bootable, working, and reason system performance. Optional patches are patches
-that provide extra features but not required to have a basic working system.
-Obsolete patches are patches that are no longer relevant.</p>
+bootable, working, and reasonable system performance. Optional patches are
+patches that provide extra features but not required to have a basic working
+system. Obsolete patches are patches that are no longer relevant.</p>
 
 <h1><a name="_Toc517697720"></a><a name="_Toc511918943">Required Patches for Kernel
 4.11</a></h1>
@@ -762,7 +715,7 @@ support more efficient communication method with the boot processor.</p>
 name="_emjfk4bgkgo2"></a>USB</h2>
 
 <p class=MsoNormal>These patches are required to properly support USB on Ampere
-eMAG SoC's. Please note that patch with hash tag 13963bb was an earlier version
+eMAG SoC. Please note that patch with hash tag 13963bb was an earlier version
 posted upstream. It is suggested that you pull in this version instead -
 https://git.kernel.org/pub/scm/linux/kernel/git/next/linux-next.git/commit/?id=c6b8e79306f515b5483eb11076e0fbfc140434a8</p>
 
@@ -894,7 +847,7 @@ https://git.kernel.org/pub/scm/linux/kernel/git/next/linux-next.git/commit/?id=c
 <p class=MsoNormal><a name="_3301o4ortual"></a>&nbsp;</p>
 
 <p class=MsoNormal>This patch is required to properly support USB on Ampere eMAG
-SoC’s. Without this patch, an USB device can enter low power state and may not
+SoC. Without this patch, an USB device can enter low power state and may not
 function correctly upon resume to normal state.</p>
 
 <table class=a3 border=1 cellspacing=0 cellpadding=0 width=635
@@ -1216,8 +1169,8 @@ subsystem which has more than 42 bit addressing.</p>
   none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>BACKPORT: ACPI: Make acpi_dev_get_resources()
-  method agnostic</span></p>
+  normal'><span style='color:black'>BACKPORT: ACPI: Make
+  acpi_dev_get_resources() method agnostic</span></p>
   </td>
  </tr>
  <tr>
@@ -1288,7 +1241,7 @@ subsystem which has more than 42 bit addressing.</p>
 <p class=MsoNormal>&nbsp;</p>
 
 <p class=MsoNormal>These patches are required to properly support PCIe in
-virtual environment for Ampere eMAG SoC’s.</p>
+virtual environment for Ampere eMAG SoC.</p>
 
 <table class=a8 border=1 cellspacing=0 cellpadding=0 width=635
  style='border-collapse:collapse;border:none'>
@@ -1400,10 +1353,10 @@ virtual environment for Ampere eMAG SoC’s.</p>
 
 <p class=MsoNormal>&nbsp;</p>
 
-<p class=MsoNormal>This patch is required to support multiple PCIe cards that require
-lot of contiguous memory. Otherwise, one or more PCIe driver will fail to load.
-This patch is only applicable to this version of the kernel. More recent
-version of the kernel does not have this issue.</p>
+<p class=MsoNormal>This patch is required to support multiple PCIe cards that
+require lot of contiguous memory. Otherwise, one or more PCIe driver will fail
+to load. This patch is only applicable to this version of the kernel. More
+recent version of the kernel does not have this issue.</p>
 
 <table class=a9 border=1 cellspacing=0 cellpadding=0 width=635
  style='border-collapse:collapse;border:none'>
@@ -1452,7 +1405,7 @@ version of the kernel does not have this issue.</p>
 <h2><a name="_Toc517697725"></a><a name="_Toc511918948">APEI</a></h2>
 
 <p class=MsoNormal>This patch is required to support APEI (RAS) properly on
-Ampere eMAG SoC’s.</p>
+Ampere eMAG SoC.</p>
 
 <table class=aa border=1 cellspacing=0 cellpadding=0 width=635
  style='border-collapse:collapse;border:none'>
@@ -1614,143 +1567,7 @@ Without this patch, open IPMI interface will not enumerate correctly.</p>
 
 <h2><a name="_Toc517697727"></a><a name="_Toc511918950">UART</a></h2>
 
-<p class=MsoNormal>These patches add serial console support only for X-Gene v1
-and v2. They are not required for Ampere eMAG SoC’s. The patch ‘f6cf545’ is
-applicable to this version of the kernel in order to back port the other
-patches.</p>
-
-<table class=ac border=1 cellspacing=0 cellpadding=0 width=635
- style='border-collapse:collapse;border:none'>
- <tr>
-  <td width=72 valign=top style='width:.75in;border-top:#F79646;border-left:
-  #F79646;border-bottom:windowtext;border-right:windowtext;border-style:solid;
-  border-width:1.0pt;background:#F79646;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='font-size:10.0pt;color:white'>Accepted Kernel</span></p>
-  </td>
-  <td width=72 valign=top style='width:.75in;border-top:solid #F79646 1.0pt;
-  border-left:none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F79646;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='font-size:10.0pt;color:white'>Hash Tag</span></p>
-  </td>
-  <td width=491 valign=top style='width:368.6pt;border-top:solid #F79646 1.0pt;
-  border-left:none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
-  background:#F79646;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='font-size:10.0pt;color:white'>Subject</span></p>
-  </td>
- </tr>
- <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>4.14</p>
-  </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>dd3f5bc</p>
-  </td>
-  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>BACKPORT: ACPI: SPCR: work around clock
-  issue on xgene UART</span></p>
-  </td>
- </tr>
- <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>4.14</p>
-  </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>9d1e7e5</p>
-  </td>
-  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>BACKPORT: ACPI: SPCR: extend XGENE 8250
-  workaround to m400</span></p>
-  </td>
- </tr>
- <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>4.14</p>
-  </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>c55a145</p>
-  </td>
-  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>BACKPORT: ACPI: SPCR: Workaround for APM
-  X-Gene 8250 UART 32-alignment errata</span></p>
-  </td>
- </tr>
- <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>4.14</p>
-  </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>62871ac</p>
-  </td>
-  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>BACKPORT: ACPI: SPCR: Use access width to
-  determine mmio usage</span></p>
-  </td>
- </tr>
- <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
-  border-bottom:solid #F79646 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>N/A</p>
-  </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
-  border-bottom:solid #F79646 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>f6cf545</span></p>
-  </td>
-  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
-  none;border-bottom:solid #F79646 1.0pt;border-right:solid #F79646 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>NOUPSTREAM: Revert 8250_dw: quirk lack of
-  spcr driver's ability to report mmio32</span></p>
-  </td>
- </tr>
-</table>
-
-<p class=MsoNormal>&nbsp;</p>
-
-<p class=MsoNormal>This patch is required for Ampere eMAG SoC's to ensure no
+<p class=MsoNormal>This patch is required for Ampere eMAG SoC to ensure no
 console characters drop.</p>
 
 <table class=ad border=1 cellspacing=0 cellpadding=0 width=635
@@ -1799,145 +1616,6 @@ console characters drop.</p>
 </table>
 
 <h2>&nbsp;</h2>
-
-<p class=MsoNormal>These patches are only applicable for X-Gene SoC v1 and v2.
-They are not required for Ampere eMAG SoC’s.</p>
-
-<table class=ae border=1 cellspacing=0 cellpadding=0 width=635
- style='border-collapse:collapse;border:none'>
- <tr>
-  <td width=72 valign=top style='width:.75in;border-top:#F79646;border-left:
-  #F79646;border-bottom:windowtext;border-right:windowtext;border-style:solid;
-  border-width:1.0pt;background:#F79646;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='font-size:10.0pt;color:white'>Accepted Kernel</span></p>
-  </td>
-  <td width=72 valign=top style='width:.75in;border-top:solid #F79646 1.0pt;
-  border-left:none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F79646;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='font-size:10.0pt;color:white'>Hash Tag</span></p>
-  </td>
-  <td width=491 valign=top style='width:368.6pt;border-top:solid #F79646 1.0pt;
-  border-left:none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
-  background:#F79646;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='font-size:10.0pt;color:white'>Subject</span></p>
-  </td>
- </tr>
- <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>4.12</p>
-  </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>67f64da</span></p>
-  </td>
-  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>BACKPORT: printk: fix double printing with
-  earlycon</span></p>
-  </td>
- </tr>
- <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>4.12</p>
-  </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>e4c8e6b</span></p>
-  </td>
-  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>BACKPORT: printk: rename selected_console
-  -&gt; preferred_console</span></p>
-  </td>
- </tr>
- <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
-  border-bottom:solid #F79646 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>4.12</p>
-  </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
-  border-bottom:solid #F79646 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>e89bfcc</span></p>
-  </td>
-  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
-  none;border-bottom:solid #F79646 1.0pt;border-right:solid #F79646 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>BACKPORT: printk: fix name/type/scope of
-  preferred_console var</span></p>
-  </td>
- </tr>
-</table>
-
-<h2><a name="_Toc517697728"></a><a name="_Toc511918951">Led</a></h2>
-
-<p class=MsoNormal>This patch is only applicable for X-Gene SoC v1 and v2. It
-is not required for Ampere Computing SoC’s.</p>
-
-<table class=af border=1 cellspacing=0 cellpadding=0 width=635
- style='border-collapse:collapse;border:none'>
- <tr>
-  <td width=72 valign=top style='width:.75in;border-top:#F79646;border-left:
-  #F79646;border-bottom:windowtext;border-right:windowtext;border-style:solid;
-  border-width:1.0pt;background:#F79646;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='font-size:10.0pt;color:white'>Accepted Kernel</span></p>
-  </td>
-  <td width=72 valign=top style='width:.75in;border-top:solid #F79646 1.0pt;
-  border-left:none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F79646;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='font-size:10.0pt;color:white'>Hash Tag</span></p>
-  </td>
-  <td width=491 valign=top style='width:368.6pt;border-top:solid #F79646 1.0pt;
-  border-left:none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
-  background:#F79646;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='font-size:10.0pt;color:white'>Subject</span></p>
-  </td>
- </tr>
- <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
-  border-bottom:solid #F79646 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>4.12</p>
-  </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
-  border-bottom:solid #F79646 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>05059ad</p>
-  </td>
-  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
-  none;border-bottom:solid #F79646 1.0pt;border-right:solid #F79646 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>BACKPORT: leds: pca955x: Correct I2C Functionality</p>
-  </td>
- </tr>
-</table>
 
 <h2><a name="_Toc511918952"></a><a name="_Toc517697729">PMU</a></h2>
 
@@ -2032,98 +1710,6 @@ Ampere Computing SoC’s.</a></p>
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>NOUPSTREAM: Disable AHCI ALPM feature for eMAG SATA</p>
-  </td>
- </tr>
-</table>
-
-<h2>Ethernet</h2>
-
-<p class=MsoNormal>These Ethernet patches are required only for X-Gene SoC v1
-and v2. They are not applicable for Ampere SoC’s.</p>
-
-<table class=af0 border=1 cellspacing=0 cellpadding=0 width=635
- style='border-collapse:collapse;border:none'>
- <tr>
-  <td width=72 valign=top style='width:.75in;border-top:#F79646;border-left:
-  #F79646;border-bottom:windowtext;border-right:windowtext;border-style:solid;
-  border-width:1.0pt;background:#F79646;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='font-size:10.0pt;color:white'>Accepted Kernel</span></p>
-  </td>
-  <td width=72 valign=top style='width:.75in;border-top:solid #F79646 1.0pt;
-  border-left:none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F79646;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='font-size:10.0pt;color:white'>Hash Tag</span></p>
-  </td>
-  <td width=491 valign=top style='width:368.6pt;border-top:solid #F79646 1.0pt;
-  border-left:none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
-  background:#F79646;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='font-size:10.0pt;color:white'>Subject</span></p>
-  </td>
- </tr>
- <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>4.14</p>
-  </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>be77716</span></p>
-  </td>
-  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>BACKPORT: drivers: net: xgene: Configure
-  tx/rx delay for ACPI</span></p>
-  </td>
- </tr>
- <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>4.14</p>
-  </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>3b5924f</span></p>
-  </td>
-  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>BACKPORT: drivers: net: xgene: Read tx/rx
-  delay for ACPI</span></p>
-  </td>
- </tr>
- <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
-  border-bottom:solid #F79646 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>4.13</p>
-  </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
-  border-bottom:solid #F79646 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>6d75f4e</span></p>
-  </td>
-  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
-  none;border-bottom:solid #F79646 1.0pt;border-right:solid #F79646 1.0pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>BACKPORT: drivers: net: xgene: Correct
-  probe sequence handling</span></p>
   </td>
  </tr>
 </table>
@@ -2279,8 +1865,8 @@ kernel.</p>
   none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>NOUPSTREAM: arm64:ilp32: change COMPAT_ELF_PLATFORM
-  to report a a subplatform for ILP32</span></p>
+  normal'><span style='color:black'>NOUPSTREAM: arm64:ilp32: change
+  COMPAT_ELF_PLATFORM to report a a subplatform for ILP32</span></p>
   </td>
  </tr>
  <tr>
@@ -2405,8 +1991,8 @@ kernel.</p>
   none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>NOUPSTREAM: arm64:ilp32: support core dump
-  generation for ILP32</span></p>
+  normal'><span style='color:black'>NOUPSTREAM: arm64:ilp32: support core dump generation
+  for ILP32</span></p>
   </td>
  </tr>
  <tr>
@@ -2468,8 +2054,8 @@ kernel.</p>
   none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>NOUPSTREAM: arm64:ilp32: COMPAT_USE_64BIT_TIME
-  is true for ILP32 tasks</span></p>
+  normal'><span style='color:black'>NOUPSTREAM: arm64:ilp32:
+  COMPAT_USE_64BIT_TIME is true for ILP32 tasks</span></p>
   </td>
  </tr>
  <tr>
@@ -2531,8 +2117,8 @@ kernel.</p>
   none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>NOUPSTREAM: arm64:ilp32: use non-compat
-  syscall names for ILP32 as for LP64</span></p>
+  normal'><span style='color:black'>NOUPSTREAM: arm64:ilp32: use non-compat syscall
+  names for ILP32 as for LP64</span></p>
   </td>
  </tr>
  <tr>
@@ -2707,9 +2293,9 @@ kernel.</p>
 
 <h2><a name="_Toc517697732"></a><a name="_Toc511918954">Configuration</a></h2>
 
-<p class=MsoNormal>These patches are required to support for X-Gene SoC v1, v2
-and Ampere eMAG SoC’s. These are configuration changes to support Ampere
-processors. These patches provide optimization for Ampere processors.</p>
+<p class=MsoNormal>These patches are required to support Ampere eMAG SoC. These
+are configuration changes to support Ampere processors. These patches provide
+optimization for Ampere processors.</p>
 
 <table class=af2 border=1 cellspacing=0 cellpadding=0 width=647
  style='border-collapse:collapse;border:none'>
@@ -3130,7 +2716,7 @@ SoC.</p>
 <p class=MsoNormal>&nbsp;</p>
 
 <p class=MsoNormal>These patches are required to properly support PCIe in
-virtual environment for Ampere eMAG SoC’s.</p>
+virtual environment for Ampere eMAG SoC.</p>
 
 <table class=a5 border=1 cellspacing=0 cellpadding=0 width=635
  style='border-collapse:collapse;border:none'>
@@ -3433,7 +3019,7 @@ href="https://github.com/AmpereComputing/ampere-centos-kernel/blob/amp-centos-7.
 <h2>Ethernet</h2>
 
 <p class=MsoNormal>This patch is only applicable for Ampere Computing SoC’s. It
-addresses CVS-2018-5803 as reported by Redhat 7.5 bz 1551053. Without this
+addresses CVS-2018-5803 as reported by open source community. Without this
 patch, LTP will fail.</p>
 
 <table class=af border=1 cellspacing=0 cellpadding=0 width=635
@@ -3485,7 +3071,7 @@ patch, LTP will fail.</p>
 <h2>Arm64</h2>
 
 <p class=MsoNormal>These patches are required to fix kernel soft lock up with
-read/write lock for Ampere eMAG SoC’s.</p>
+read/write lock for Ampere eMAG SoC.</p>
 
 <table class=a5 border=1 cellspacing=0 cellpadding=0 width=635
  style='border-collapse:collapse;border:none'>
@@ -3572,24 +3158,45 @@ read/write lock for Ampere eMAG SoC’s.</p>
   </td>
  </tr>
  <tr>
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:solid #F79646 1.0pt;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>4.19-rc1</p>
+  </td>
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>d5fadca</p>
+  </td>
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>BACKPORT: arm64: kconfig: Ensure spinlock fastpaths are inlined if
+  !PREEMPT</p>
+  </td>
+ </tr>
+ <tr>
   <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid #F79646 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>4.19-rc1</p>
+  normal'>4.16</p>
   </td>
   <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
   border-bottom:solid #F79646 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>d5fadca</p>
+  normal'>f8f830f</p>
   </td>
   <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
   none;border-bottom:solid #F79646 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>BACKPORT: arm64: kconfig: Ensure spinlock fastpaths are inlined if
-  !PREEMPT</p>
+  normal'>BACKPORT: arm64: cpufeature: __this_cpu_has_cap() shouldn't stop
+  early</p>
   </td>
  </tr>
 </table>
@@ -4177,9 +3784,9 @@ community. This is a port to support this version of the kernel.</p>
 
 <h2><a name="_Toc517697739">Configuration</a></h2>
 
-<p class=MsoNormal>These patches are required to support for X-Gene SoC v1, v2
-and Ampere eMAG SoC’s. These are configuration changes to support Ampere
-processors. These patches provide optimization for Ampere processors.</p>
+<p class=MsoNormal>These patches are required to support Ampere eMAG SoC. These
+are configuration changes to support Ampere processors. These patches provide
+optimization for Ampere processors.</p>
 
 <table class=af2 border=1 cellspacing=0 cellpadding=0 width=647
  style='border-collapse:collapse;border:none'>
