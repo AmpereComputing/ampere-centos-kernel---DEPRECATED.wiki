@@ -4,6 +4,7 @@
 <head>
 <meta http-equiv=Content-Type content="text/html; charset=windows-1252">
 <meta name=Generator content="Microsoft Word 15 (filtered)">
+
 <!--
  /* Font Definitions */
  @font-face
@@ -287,9 +288,6 @@ kernel. Ampere eMAG SoC kernels are based on stock kernel from CentOS.</p>
   normal'>- Branch amp-centos-7.4-kernel: CentOS kernel 4.11 for eMAG</p>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>- Branch amp-centos-7.5-kernel: CentOS kernel 4.14 for eMAG</p>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>- Branch amp-centos-7.5-kernel-ilp32: CentOS kernel 4.14 which has ILP32
-  support to improve CPU performance for eMAG</p>
   </td>
  </tr>
  <tr>
@@ -310,9 +308,6 @@ kernel. Ampere eMAG SoC kernels are based on stock kernel from CentOS.</p>
   normal'>- Branch amp-centos-7.4-build: CentOS kernel 4.11 RPM’s for eMAG</p>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>- Branch amp-centos-7.5-build: CentOS kernel 4.14 RPM’s for eMAG</p>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>- Branch amp-centos-7.5-build-ilp32: CentOS kernel 4.14 RPM’s which
-  has ILP32 support to improve CPU performance for eMAG</p>
   </td>
  </tr>
 </table>
@@ -1559,8 +1554,8 @@ Without this patch, open IPMI interface will not enumerate correctly.</p>
   none;border-bottom:solid #F79646 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:#333333;background:white'>BACKPORT: ACPI / scan:
-  Fix enumeration for special SPI and I2C devices</span></p>
+  normal'><span style='color:#333333;background:white'>BACKPORT: ACPI / scan: Fix
+  enumeration for special SPI and I2C devices</span></p>
   </td>
  </tr>
 </table>
@@ -3158,20 +3153,20 @@ read/write lock for Ampere eMAG SoC.</p>
   </td>
  </tr>
  <tr>
-  <td width=0 valign=top style='width:0in;border-top:none;border-left:solid #F79646 1.0pt;
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>4.19-rc1</p>
   </td>
-  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>d5fadca</p>
   </td>
-  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>BACKPORT: arm64: kconfig: Ensure spinlock fastpaths are inlined if
@@ -3179,20 +3174,20 @@ read/write lock for Ampere eMAG SoC.</p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
-  border-bottom:solid #F79646 1.0pt;border-right:solid windowtext 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:solid #F79646 1.0pt;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>4.16</p>
   </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
-  border-bottom:solid #F79646 1.0pt;border-right:solid windowtext 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>f8f830f</p>
   </td>
-  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
-  none;border-bottom:solid #F79646 1.0pt;border-right:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>BACKPORT: arm64: cpufeature: __this_cpu_has_cap() shouldn't stop
@@ -3203,12 +3198,228 @@ read/write lock for Ampere eMAG SoC.</p>
 
 <p class=MsoNormal>&nbsp;</p>
 
+<p class=MsoNormal>These patches are required to fix eMAG Spectre variant 2 for
+Ampere eMAG SoC.</p>
+
+<table class=a5 border=1 cellspacing=0 cellpadding=0 width=635
+ style='border-collapse:collapse;border:none'>
+ <tr>
+  <td width=72 valign=top style='width:.75in;border-top:#F79646;border-left:
+  #F79646;border-bottom:windowtext;border-right:windowtext;border-style:solid;
+  border-width:1.0pt;background:#F79646;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'><span style='font-size:10.0pt;color:white'>Accepted Kernel</span></p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:solid #F79646 1.0pt;
+  border-left:none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  background:#F79646;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'><span style='font-size:10.0pt;color:white'>Hash Tag</span></p>
+  </td>
+  <td width=491 valign=top style='width:368.6pt;border-top:solid #F79646 1.0pt;
+  border-left:none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  background:#F79646;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'><span style='font-size:10.0pt;color:white'>Subject</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>N/A</p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>04cd507</p>
+  </td>
+  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>BACKPORT: VARIANT 2: arm64: Add initial retpoline support.</p>
+  </td>
+ </tr>
+ <tr>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>N/A</p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>de819a8</p>
+  </td>
+  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>BACKPORT: VARIANT 2: arm64: asm: Use *_nospec variants for blr and
+  br.</p>
+  </td>
+ </tr>
+ <tr>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>N/A</p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>54a096b</p>
+  </td>
+  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>BACKPORT: VARIANT 2: arm64: Add MIDR_APM_POTENZA.</p>
+  </td>
+ </tr>
+ <tr>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>N/A</p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>04426ea</p>
+  </td>
+  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>BACKPORT: VARIANT 2: arm64: insn: Add offset getter/setter for adr.</p>
+  </td>
+ </tr>
+ <tr>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>N/A</p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>a4b9657</p>
+  </td>
+  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>BACKPORT: VARIANT 2: arm64: alternatives: Add support for adr/adrp
+  with offset in alt block.</p>
+  </td>
+ </tr>
+ <tr>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>N/A</p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>2a47f70</p>
+  </td>
+  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>BACKPORT: VARIANT 2: arm64: Use alternative framework for retpoline.</p>
+  </td>
+ </tr>
+ <tr>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>N/A</p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>88b8ae7</p>
+  </td>
+  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>BACKPORT: VARIANT 2: arm64: Provide spectre v2 status via generic CPU
+  vulnerability folder.</p>
+  </td>
+ </tr>
+ <tr>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>N/A</p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>b208120</p>
+  </td>
+  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>BACKPORT: VARIANT 2: arm64: retpoline: Only compile retpolines if
+  CONFIG_RETPOLINE is set.</p>
+  </td>
+ </tr>
+ <tr>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  border-bottom:solid #F79646 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>N/A</p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  border-bottom:solid #F79646 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>bfb2bc7</p>
+  </td>
+  <td width=491 valign=top style='width:368.6pt;border-top:none;border-left:
+  none;border-bottom:solid #F79646 1.0pt;border-right:solid #F79646 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>BACKPORT: VARIANT 2: arm64: retpoline: Don't use retpoline in KVM's
+  HYP part.</p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
 <h2>ILP32</h2>
 
-<p class=MsoNormal>These patches are required to improve CPU performance and
-only available in amp-centos-7.5-kernel-ilp32 branch. Please be aware that
-ILP32 support is targeted in future version of the kernel by the open source
-community. This is a port to support this version of the kernel.</p>
+<p class=MsoNormal>These patches are required to improve CPU performance.
+Please be aware that ILP32 support is targeted in future version of the kernel
+by the open source community. This is a port to support this version of the
+kernel.</p>
 
 <table class=af1 border=1 cellspacing=0 cellpadding=0 width=641
  style='border-collapse:collapse;border:none'>
@@ -3233,20 +3444,20 @@ community. This is a port to support this version of the kernel.</p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>N/A</p>
   </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  <td width=0 valign=bottom style='width:0in;border-top:none;border-left:none;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>4ae95e1</span></p>
+  normal'><span style='color:black'>94c89f1</span></p>
   </td>
-  <td width=497 valign=top style='width:373.1pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='color:black'>NOUPSTREAM: ILP32: arm64: config: disable
@@ -3254,20 +3465,20 @@ community. This is a port to support this version of the kernel.</p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>N/A</p>
   </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  <td width=0 valign=bottom style='width:0in;border-top:none;border-left:none;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>b7659aa</span></p>
+  normal'><span style='color:black'>78e0998</span></p>
   </td>
-  <td width=497 valign=top style='width:373.1pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='color:black'>BACKPORT: ILP32: arm64: ilp32: Make the
@@ -3275,20 +3486,20 @@ community. This is a port to support this version of the kernel.</p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>N/A</p>
   </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  <td width=0 valign=bottom style='width:0in;border-top:none;border-left:none;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>6afd351</span></p>
+  normal'><span style='color:black'>7075ec3</span></p>
   </td>
-  <td width=497 valign=top style='width:373.1pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='color:black'>BACKPORT: ILP32: arm64: ilp32: add
@@ -3296,20 +3507,20 @@ community. This is a port to support this version of the kernel.</p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>N/A</p>
   </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  <td width=0 valign=bottom style='width:0in;border-top:none;border-left:none;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>cf27e9b</span></p>
+  normal'><span style='color:black'>5a6c38c</span></p>
   </td>
-  <td width=497 valign=top style='width:373.1pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='color:black'>BACKPORT: ILP32: arm64: ilp32: add
@@ -3317,20 +3528,20 @@ community. This is a port to support this version of the kernel.</p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>N/A</p>
   </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  <td width=0 valign=bottom style='width:0in;border-top:none;border-left:none;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>87306ad</span></p>
+  normal'><span style='color:black'>99d0420</span></p>
   </td>
-  <td width=497 valign=top style='width:373.1pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='color:black'>BACKPORT: ILP32: arm64: ptrace: handle
@@ -3338,20 +3549,20 @@ community. This is a port to support this version of the kernel.</p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>N/A</p>
   </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  <td width=0 valign=bottom style='width:0in;border-top:none;border-left:none;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>1805182</span></p>
+  normal'><span style='color:black'>7b3241a</span></p>
   </td>
-  <td width=497 valign=top style='width:373.1pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='color:black'>BACKPORT: ILP32: arm64: ilp32: introduce
@@ -3359,20 +3570,20 @@ community. This is a port to support this version of the kernel.</p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>N/A</p>
   </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  <td width=0 valign=bottom style='width:0in;border-top:none;border-left:none;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>88deb06</span></p>
+  normal'><span style='color:black'>360ed1d</span></p>
   </td>
-  <td width=497 valign=top style='width:373.1pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='color:black'>BACKPORT: ILP32: arm64: signal32: move
@@ -3380,20 +3591,20 @@ community. This is a port to support this version of the kernel.</p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>N/A</p>
   </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  <td width=0 valign=bottom style='width:0in;border-top:none;border-left:none;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>0e9dedc</span></p>
+  normal'><span style='color:black'>e3988e9</span></p>
   </td>
-  <td width=497 valign=top style='width:373.1pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='color:black'>BACKPORT: ILP32: arm64: signal: share lp64
@@ -3401,20 +3612,20 @@ community. This is a port to support this version of the kernel.</p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>N/A</p>
   </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  <td width=0 valign=bottom style='width:0in;border-top:none;border-left:none;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>45e33b0</span></p>
+  normal'><span style='color:black'>d818544</span></p>
   </td>
-  <td width=497 valign=top style='width:373.1pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='color:black'>BACKPORT: ILP32: arm64: ilp32: add
@@ -3422,20 +3633,20 @@ community. This is a port to support this version of the kernel.</p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>N/A</p>
   </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  <td width=0 valign=bottom style='width:0in;border-top:none;border-left:none;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>2b6c9d9</span></p>
+  normal'><span style='color:black'>1a166a3</span></p>
   </td>
-  <td width=497 valign=top style='width:373.1pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='color:black'>BACKPORT: ILP32: arm64: ilp32: share
@@ -3443,20 +3654,20 @@ community. This is a port to support this version of the kernel.</p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>N/A</p>
   </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  <td width=0 valign=bottom style='width:0in;border-top:none;border-left:none;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>1d7181d</span></p>
+  normal'><span style='color:black'>9f1ed8f</span></p>
   </td>
-  <td width=497 valign=top style='width:373.1pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='color:black'>BACKPORT: ILP32: arm64: ilp32: introduce
@@ -3464,20 +3675,20 @@ community. This is a port to support this version of the kernel.</p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>N/A</p>
   </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  <td width=0 valign=bottom style='width:0in;border-top:none;border-left:none;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>948eae6</span></p>
+  normal'><span style='color:black'>6949d3d</span></p>
   </td>
-  <td width=497 valign=top style='width:373.1pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='color:black'>BACKPORT: ILP32: arm64: change
@@ -3485,20 +3696,20 @@ community. This is a port to support this version of the kernel.</p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>N/A</p>
   </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  <td width=0 valign=bottom style='width:0in;border-top:none;border-left:none;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>5c54b29</span></p>
+  normal'><span style='color:black'>6bd38d4</span></p>
   </td>
-  <td width=497 valign=top style='width:373.1pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='color:black'>BACKPORT: ILP32: arm64: introduce
@@ -3506,20 +3717,20 @@ community. This is a port to support this version of the kernel.</p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>N/A</p>
   </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  <td width=0 valign=bottom style='width:0in;border-top:none;border-left:none;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>268499f</span></p>
+  normal'><span style='color:black'>3fa1831</span></p>
   </td>
-  <td width=497 valign=top style='width:373.1pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='color:black'>BACKPORT: ILP32: arm64: ilp32: add
@@ -3527,20 +3738,20 @@ community. This is a port to support this version of the kernel.</p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>N/A</p>
   </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  <td width=0 valign=bottom style='width:0in;border-top:none;border-left:none;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>022f29d</span></p>
+  normal'><span style='color:black'>a8f2bc6</span></p>
   </td>
-  <td width=497 valign=top style='width:373.1pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='color:black'>BACKPORT: ILP32: arm64: introduce
@@ -3548,20 +3759,20 @@ community. This is a port to support this version of the kernel.</p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>N/A</p>
   </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  <td width=0 valign=bottom style='width:0in;border-top:none;border-left:none;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>33404b2</span></p>
+  normal'><span style='color:black'>01d5793</span></p>
   </td>
-  <td width=497 valign=top style='width:373.1pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='color:black'>BACKPORT: ILP32: arm64: uapi: set
@@ -3569,20 +3780,20 @@ community. This is a port to support this version of the kernel.</p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>N/A</p>
   </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  <td width=0 valign=bottom style='width:0in;border-top:none;border-left:none;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>c252f18</span></p>
+  normal'><span style='color:black'>fdf446c</span></p>
   </td>
-  <td width=497 valign=top style='width:373.1pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='color:black'>BACKPORT: ILP32: arm64: rename functions
@@ -3590,20 +3801,20 @@ community. This is a port to support this version of the kernel.</p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>N/A</p>
   </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  <td width=0 valign=bottom style='width:0in;border-top:none;border-left:none;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>96659f6</span></p>
+  normal'><span style='color:black'>80eaafd</span></p>
   </td>
-  <td width=497 valign=top style='width:373.1pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='color:black'>BACKPORT: ILP32: arm64: rename COMPAT to
@@ -3611,20 +3822,20 @@ community. This is a port to support this version of the kernel.</p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>N/A</p>
   </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  <td width=0 valign=bottom style='width:0in;border-top:none;border-left:none;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>af8f8a3</span></p>
+  normal'><span style='color:black'>dead8cb</span></p>
   </td>
-  <td width=497 valign=top style='width:373.1pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='color:black'>BACKPORT: ILP32: arm64: ilp32: add
@@ -3632,20 +3843,20 @@ community. This is a port to support this version of the kernel.</p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>N/A</p>
   </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  <td width=0 valign=bottom style='width:0in;border-top:none;border-left:none;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>ad11f8a</span></p>
+  normal'><span style='color:black'>1f276a7</span></p>
   </td>
-  <td width=497 valign=top style='width:373.1pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='color:black'>BACKPORT: ILP32: arm64: thread: move thread
@@ -3653,20 +3864,20 @@ community. This is a port to support this version of the kernel.</p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>N/A</p>
   </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  <td width=0 valign=bottom style='width:0in;border-top:none;border-left:none;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>0cb5894</span></p>
+  normal'><span style='color:black'>7b4909b</span></p>
   </td>
-  <td width=497 valign=top style='width:373.1pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='color:black'>BACKPORT: ILP32: arm64: asm-generic: Drop
@@ -3674,20 +3885,20 @@ community. This is a port to support this version of the kernel.</p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>N/A</p>
   </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  <td width=0 valign=bottom style='width:0in;border-top:none;border-left:none;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>2d1be20</span></p>
+  normal'><span style='color:black'>9ac753f</span></p>
   </td>
-  <td width=497 valign=top style='width:373.1pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='color:black'>BACKPORT: ILP32: arm64: 32-bit userspace
@@ -3695,20 +3906,20 @@ community. This is a port to support this version of the kernel.</p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>N/A</p>
   </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  <td width=0 valign=bottom style='width:0in;border-top:none;border-left:none;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>37e0399</span></p>
+  normal'><span style='color:black'>42d7c6f</span></p>
   </td>
-  <td width=497 valign=top style='width:373.1pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='color:black'>BACKPORT: ILP32: arm64: compat ABI: use
@@ -3716,20 +3927,20 @@ community. This is a port to support this version of the kernel.</p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>N/A</p>
   </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  <td width=0 valign=bottom style='width:0in;border-top:none;border-left:none;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>48537d7</span></p>
+  normal'><span style='color:black'>b960a3d</span></p>
   </td>
-  <td width=497 valign=top style='width:373.1pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='color:black'>BACKPORT: ILP32: arm64: ptrace: Add compat
@@ -3737,20 +3948,20 @@ community. This is a port to support this version of the kernel.</p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>N/A</p>
   </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  <td width=0 valign=bottom style='width:0in;border-top:none;border-left:none;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>cc0977b</span></p>
+  normal'><span style='color:black'>1e3d492</span></p>
   </td>
-  <td width=497 valign=top style='width:373.1pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='color:black'>BACKPORT: ILP32: arm64: signal: Make
@@ -3758,20 +3969,20 @@ community. This is a port to support this version of the kernel.</p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid #F79646 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'>N/A</p>
   </td>
-  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  <td width=0 valign=bottom style='width:0in;border-top:none;border-left:none;
   border-bottom:solid #F79646 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>145dfe9</span></p>
+  normal'><span style='color:black'>d6d76a2</span></p>
   </td>
-  <td width=497 valign=top style='width:373.1pt;border-top:none;border-left:
-  none;border-bottom:solid #F79646 1.0pt;border-right:solid #F79646 1.0pt;
+  <td width=0 valign=top style='width:0in;border-top:none;border-left:none;
+  border-bottom:solid #F79646 1.0pt;border-right:solid #F79646 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='color:black'>BACKPORT: ILP32: arm64: move TASK_*
@@ -3987,6 +4198,26 @@ compiler.</p>
  </tr>
  <tr>
   <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>N/A</p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'><span style='color:black'>61f9663</span></p>
+  </td>
+  <td width=503 valign=top style='width:377.6pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid #F79646 1.0pt;
+  padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>NOUPSTREAM: scripts: Update Ampere native toolchain</p>
+  </td>
+ </tr>
+ <tr>
+  <td width=72 valign=top style='width:.75in;border-top:none;border-left:solid #F79646 1.0pt;
   border-bottom:solid #F79646 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
@@ -3996,7 +4227,7 @@ compiler.</p>
   border-bottom:solid #F79646 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='color:black'>61f9663</span></p>
+  normal'><span style='color:black'>d38707b</span></p>
   </td>
   <td width=503 valign=top style='width:377.6pt;border-top:none;border-left:
   none;border-bottom:solid #F79646 1.0pt;border-right:solid #F79646 1.0pt;
