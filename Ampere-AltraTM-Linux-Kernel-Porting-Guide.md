@@ -3,7 +3,6 @@
 <head>
 <meta http-equiv=Content-Type content="text/html; charset=utf-8">
 <meta name=Generator content="Microsoft Word 15 (filtered)">
-
 </head>
 
 <body lang=EN-US link="#0563C1" vlink="#954F72">
@@ -1986,92 +1985,6 @@ color:black'>&nbsp;</span></b></p>
 
 </div>
 
-<div>
-
-<hr class=msocomoff align=left size=1 width="33%">
-
-<div>
-
-<div id="_com_1" class=msocomtxt language=JavaScript
-onmouseover="msoCommentShow('_anchor_1','_com_1')"
-onmouseout="msoCommentHide('_com_1')"><a name="_msocom_1"></a>
-
-<p class=MsoNormal><span style='font-family:"Liberation Serif",serif'>Remove
-based on comments below.</span></p>
-
-</div>
-
-</div>
-
-<div>
-
-<div id="_com_2" class=msocomtxt language=JavaScript
-onmouseover="msoCommentShow('_anchor_2','_com_2')"
-onmouseout="msoCommentHide('_com_2')"><a name="_msocom_2"></a>
-
-<p class=MsoNormal><span style='font-family:"Liberation Serif",serif'>Hashes
-should links ideally.</span></p>
-
-</div>
-
-</div>
-
-<div>
-
-<div id="_com_3" class=msocomtxt language=JavaScript
-onmouseover="msoCommentShow('_anchor_3','_com_3')"
-onmouseout="msoCommentHide('_com_3')"><a name="_msocom_3"></a>
-
-<p class=MsoNormal><span style='font-family:"Liberation Serif",serif'>This will
-need to be in the config, this applies to all other config patches too. If
-they're included in code patches then let's not list them, if they're required
-then list them as a BACKPORT but NOUPSTREAM doesn't make sense.</span></p>
-
-</div>
-
-</div>
-
-<div>
-
-<div id="_com_4" class=msocomtxt language=JavaScript
-onmouseover="msoCommentShow('_anchor_4','_com_4')"
-onmouseout="msoCommentHide('_com_4')"><a name="_msocom_4"></a>
-
-<p class=MsoNormal><span style='font-family:"Liberation Serif",serif'>See
-comment above.</span></p>
-
-</div>
-
-</div>
-
-<div>
-
-<div id="_com_5" class=msocomtxt language=JavaScript
-onmouseover="msoCommentShow('_anchor_5','_com_5')"
-onmouseout="msoCommentHide('_com_5')"><a name="_msocom_5"></a>
-
-<p class=MsoNormal><span style='font-family:"Liberation Serif",serif'>Is this
-needed for Altra, if not why not?</span></p>
-
-</div>
-
-</div>
-
-<div>
-
-<div id="_com_6" class=msocomtxt language=JavaScript
-onmouseover="msoCommentShow('_anchor_6','_com_6')"
-onmouseout="msoCommentHide('_com_6')"><a name="_msocom_6"></a>
-
-<p class=MsoNormal><span style='font-family:"Liberation Serif",serif'>Can you
-add the crc32 patch here?
-https://github.com/torvalds/linux/commit/7481cddf29ede204b475facc40e6f65459939881</span></p>
-
-</div>
-
-</div>
-
-</div>
 
 </body>
 
