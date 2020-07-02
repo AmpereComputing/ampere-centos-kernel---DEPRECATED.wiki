@@ -457,46 +457,46 @@ DMC-620, CMN-600, ARM DSU, SPE PMU hardware on Ampere Altra.</span></p>
 <table class=MsoNormalTable border=1 cellspacing=0 cellpadding=0 width=683
  style='width:512.5pt;margin-left:5.4pt;border-collapse:collapse;border:none'>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   background:#F79646;padding:0in 5.4pt 0in 4.9pt'>
   <p class=MsoNormal><span style='font-size:10.0pt;color:black'>Accepted Kernel</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border:solid #ED7D31 1.0pt;
   border-left:none;background:#F79646;padding:0in 5.4pt 0in 4.9pt'>
   <p class=MsoNormal><span style='font-size:10.0pt;color:black'>Hash Tag</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border:solid #ED7D31 1.0pt;
+  <td width=532 valign=top style='width:399.25pt;border:solid #ED7D31 1.0pt;
   border-left:none;background:#F79646;padding:0in 5.4pt 0in 4.9pt'>
   <p class=MsoNormal><span style='font-size:10.0pt;color:black'>Subject</span></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>&nbsp;</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>&nbsp;</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><b><span style='color:black'>CMN-600</span></b></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal style='line-height:106%'><span style='color:black'>TBD</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>55bce93</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>BACKPORT: perf: Add Arm CMN-600
@@ -504,16 +504,16 @@ DMC-620, CMN-600, ARM DSU, SPE PMU hardware on Ampere Altra.</span></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal style='line-height:106%'><span style='color:black'>TBD</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>e5d5535</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>BACKPORT: WIP: perf: Add Arm
@@ -521,16 +521,16 @@ DMC-620, CMN-600, ARM DSU, SPE PMU hardware on Ampere Altra.</span></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal style='line-height:106%'><span style='color:black'>TBD</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>e524280</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>BACKPORT: WIP: perf/arm-cmn: Add
@@ -538,16 +538,16 @@ DMC-620, CMN-600, ARM DSU, SPE PMU hardware on Ampere Altra.</span></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal style='line-height:106%'><span style='color:black'>TBD</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>d872d48</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>NOUPSTREAM</span><a
@@ -556,16 +556,16 @@ DMC-620, CMN-600, ARM DSU, SPE PMU hardware on Ampere Altra.</span></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal style='line-height:106%'><span style='color:black'>TBD</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>19a1b38</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>Perf: arm-cmn: Allow irq to be
@@ -573,16 +573,16 @@ DMC-620, CMN-600, ARM DSU, SPE PMU hardware on Ampere Altra.</span></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal style='line-height:106%'><span style='color:black'>TBD</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>c6f079f</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>perf: arm_cmn: improve and make
@@ -590,32 +590,32 @@ DMC-620, CMN-600, ARM DSU, SPE PMU hardware on Ampere Altra.</span></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>&nbsp;</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>&nbsp;</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><b><span style='color:black'>ARM SPE</span></b></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>5.2</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>2f798e1</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>BACKPORT: crypto: authenc - fix
@@ -623,16 +623,16 @@ DMC-620, CMN-600, ARM DSU, SPE PMU hardware on Ampere Altra.</span></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>5.2</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>88946a</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>BACKPORT: ACPI/PPTT: Modify node
@@ -640,16 +640,16 @@ DMC-620, CMN-600, ARM DSU, SPE PMU hardware on Ampere Altra.</span></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>5.2</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>4a82e16</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>BACKPORT: ACPI/PPTT: Add
@@ -657,16 +657,16 @@ DMC-620, CMN-600, ARM DSU, SPE PMU hardware on Ampere Altra.</span></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>5.2</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>109e804</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>BACKPORT: arm_pmu: acpi: spe:
@@ -674,16 +674,16 @@ DMC-620, CMN-600, ARM DSU, SPE PMU hardware on Ampere Altra.</span></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>5.2</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>83ceadd</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>BACKPORT: perf: arm_spe: Enable
@@ -691,16 +691,16 @@ DMC-620, CMN-600, ARM DSU, SPE PMU hardware on Ampere Altra.</span></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>5.2</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>9649e43</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>BACKPORT: ACPICA: ACPI 6.3: PPTT
@@ -708,16 +708,16 @@ DMC-620, CMN-600, ARM DSU, SPE PMU hardware on Ampere Altra.</span></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>5.2</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>20a3235</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>BACKPORT: ACPICA: ACPI 6.3:
@@ -725,16 +725,16 @@ DMC-620, CMN-600, ARM DSU, SPE PMU hardware on Ampere Altra.</span></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal style='line-height:106%'><span style='color:black'>TBD</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>f0bfb65</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>NOUPSTREAM:</span><a
@@ -743,32 +743,32 @@ DMC-620, CMN-600, ARM DSU, SPE PMU hardware on Ampere Altra.</span></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>&nbsp;</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>&nbsp;</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><b><span style='color:black'>ARM DSU</span></b></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal style='line-height:106%'><span style='color:black'>TBD</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>c015bb2</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>perf: arm_dsu: Allow IRQ to be
@@ -776,16 +776,16 @@ DMC-620, CMN-600, ARM DSU, SPE PMU hardware on Ampere Altra.</span></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal style='line-height:106%'><span style='color:black'>TBD</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>d5b4ea2</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>perf: arm_dsu: Support ACPI
@@ -793,16 +793,16 @@ DMC-620, CMN-600, ARM DSU, SPE PMU hardware on Ampere Altra.</span></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal style='line-height:106%'><span style='color:black'>TBD</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>63fbb8b</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>NOUPSTREAM: centos: defconfig:
@@ -810,32 +810,32 @@ DMC-620, CMN-600, ARM DSU, SPE PMU hardware on Ampere Altra.</span></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>&nbsp;</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>&nbsp;</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><b><span style='color:black'>ARM DMC-620</span></b></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal style='line-height:106%'><span style='color:black'>TBD</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>e287be8</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>perf: Add ARM DMC-620 PMU
@@ -843,16 +843,16 @@ DMC-620, CMN-600, ARM DSU, SPE PMU hardware on Ampere Altra.</span></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal style='line-height:106%'><span style='color:black'>TBD</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>2f21c8a</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>NOUPSTREAM: centos: defconfig:
@@ -860,16 +860,16 @@ DMC-620, CMN-600, ARM DSU, SPE PMU hardware on Ampere Altra.</span></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal style='line-height:106%'><span style='color:black'>TBD</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>871759d</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>perf: arm_dmc620: Update ACPI
@@ -877,32 +877,32 @@ DMC-620, CMN-600, ARM DSU, SPE PMU hardware on Ampere Altra.</span></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal style='line-height:106%'><span style='color:black'>&nbsp;</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>&nbsp;</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><b><span style='color:black'>ARM SMMUv3 PMU (PMCG)</span></b></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal style='line-height:106%'><span style='color:black'>5.6</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>0a24ea6</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>perf/core: Add function to test
@@ -910,16 +910,16 @@ DMC-620, CMN-600, ARM DSU, SPE PMU hardware on Ampere Altra.</span></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal style='line-height:106%'><span style='color:black'>5.6</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>23353f8</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>BACKPORT: perf/core: Add PERF_PMU_CAP_NO_EXCLUDE
@@ -927,16 +927,16 @@ DMC-620, CMN-600, ARM DSU, SPE PMU hardware on Ampere Altra.</span></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal style='line-height:106%'><span style='color:black'>5.6</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>90314cd</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>BACKPORT: ACPI/IORT: Add support
@@ -944,16 +944,16 @@ DMC-620, CMN-600, ARM DSU, SPE PMU hardware on Ampere Altra.</span></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal style='line-height:106%'><span style='color:black'>5.6</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>1fa69b2</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>BACKPORT: perf/smmuv3: Add arm64
@@ -961,16 +961,16 @@ DMC-620, CMN-600, ARM DSU, SPE PMU hardware on Ampere Altra.</span></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal style='line-height:106%'><span style='color:black'>5.6</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>6f3efbe</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>BACKPORT: perf/smmuv3: Add MSI
@@ -978,16 +978,16 @@ DMC-620, CMN-600, ARM DSU, SPE PMU hardware on Ampere Altra.</span></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal style='line-height:106%'><span style='color:black'>5.6</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>236a28b</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>BACKPORT: perf/smmuv3: Validate
@@ -995,16 +995,16 @@ DMC-620, CMN-600, ARM DSU, SPE PMU hardware on Ampere Altra.</span></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal style='line-height:106%'><span style='color:black'>5.6</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>9482e6e</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>BACKPORT: perf/smmuv3: Validate
@@ -1012,16 +1012,16 @@ DMC-620, CMN-600, ARM DSU, SPE PMU hardware on Ampere Altra.</span></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal style='line-height:106%'><span style='color:black'>5.6</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>43046fc</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>BACKPORT: perf/smmuv3: Remove
@@ -1029,16 +1029,16 @@ DMC-620, CMN-600, ARM DSU, SPE PMU hardware on Ampere Altra.</span></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal style='line-height:106%'><span style='color:black'>Accepted</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>1164351</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>Allow sharing MMIO registers
@@ -1046,16 +1046,16 @@ DMC-620, CMN-600, ARM DSU, SPE PMU hardware on Ampere Altra.</span></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal style='line-height:106%'><span style='color:black'>Accepted</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>4964038</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>ACPI/IORT: Fix PMCG node always look
@@ -1063,37 +1063,20 @@ DMC-620, CMN-600, ARM DSU, SPE PMU hardware on Ampere Altra.</span></p>
   </td>
  </tr>
  <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
+  <td width=75 valign=top style='width:55.95pt;border:solid #ED7D31 1.0pt;
   border-top:none;padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal style='line-height:106%'><span style='color:black'>TBD</span></p>
   </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  <td width=76 valign=top style='width:57.3pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>283833f</span></p>
   </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
+  <td width=532 valign=top style='width:399.25pt;border-top:none;border-left:
   none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
   padding:0in 5.4pt 0in 5.15pt'>
   <p class=MsoNormal><span style='color:black'>NOUPSTREAM: perf: arm_cmn: add
   new code drop off from ARM.</span></p>
-  </td>
- </tr>
- <tr>
-  <td width=72 valign=top style='width:53.95pt;border:solid #ED7D31 1.0pt;
-  border-top:none;padding:0in 5.4pt 0in 5.15pt'>
-  <p class=MsoNormal style='line-height:106%'><span style='color:black'>TBD</span></p>
-  </td>
-  <td width=76 valign=top style='width:57.35pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
-  padding:0in 5.4pt 0in 5.15pt'>
-  <p class=MsoNormal><span style='color:black'>0d8dd94</span></p>
-  </td>
-  <td width=535 valign=top style='width:401.2pt;border-top:none;border-left:
-  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
-  padding:0in 5.4pt 0in 5.15pt'>
-  <p class=MsoNormal><span style='color:black'>drivers/pci: Add ecam quirk for
-  Ampere Altra SOC.</span></p>
   </td>
  </tr>
 </table>
@@ -1365,6 +1348,48 @@ vulnerability features in sysfs.</span></p>
   <p class=MsoNormal><span style='color:black'>NOUPSTREAM: VARIANT 2: arm64:
   add vulnerability show for retpoline spectre-v2</span><a name="_msoanchor_5"></a><a
   href="#_msocom_5">[MM5]</a>&nbsp;</p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal><b><span style='font-size:18.0pt;color:black'>&nbsp;</span></b></p>
+
+<p class=MsoNormal><span style='color:black'>This patch is required to fix PCI
+ECAM reading for Altra SOC.</span></p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<table class=MsoNormalTable border=1 cellspacing=0 cellpadding=0 width=653
+ style='width:489.75pt;margin-left:5.4pt;border-collapse:collapse;border:none'>
+ <tr>
+  <td width=72 valign=top style='width:.75in;border:solid #ED7D31 1.0pt;
+  background:#F79646;padding:0in 5.4pt 0in 4.9pt'>
+  <p class=MsoNormal><span style='font-size:10.0pt;color:black'>Accepted Kernel</span></p>
+  </td>
+  <td width=74 valign=top style='width:55.7pt;border:solid #ED7D31 1.0pt;
+  border-left:none;background:#F79646;padding:0in 5.4pt 0in 4.9pt'>
+  <p class=MsoNormal><span style='font-size:10.0pt;color:black'>Hash Tag</span></p>
+  </td>
+  <td width=507 valign=top style='width:380.05pt;border:solid #ED7D31 1.0pt;
+  border-left:none;background:#F79646;padding:0in 5.4pt 0in 4.9pt'>
+  <p class=MsoNormal><span style='font-size:10.0pt;color:black'>Subject</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td width=72 valign=top style='width:.75in;border:solid #ED7D31 1.0pt;
+  border-top:none;padding:0in 5.4pt 0in 4.9pt'>
+  <p class=MsoNormal>TBD</p>
+  </td>
+  <td width=74 valign=top style='width:55.7pt;border-top:none;border-left:none;
+  border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  padding:0in 5.4pt 0in 4.9pt'>
+  <p class=MsoNormal><span style='color:black'>0d8dd94</span></p>
+  </td>
+  <td width=507 valign=top style='width:380.05pt;border-top:none;border-left:
+  none;border-bottom:solid #ED7D31 1.0pt;border-right:solid #ED7D31 1.0pt;
+  padding:0in 5.4pt 0in 4.9pt'>
+  <p class=MsoNormal><span style='color:black'>drivers/pci: Add ecam quirk for
+  Ampere Altra SOC.</span></p>
   </td>
  </tr>
 </table>
