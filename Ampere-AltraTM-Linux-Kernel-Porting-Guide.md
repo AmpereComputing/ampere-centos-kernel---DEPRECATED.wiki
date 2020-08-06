@@ -1,3 +1,5 @@
+![Ampere Computing](https://avatars2.githubusercontent.com/u/34519842?s=400&u=1d29afaac44f477cbb0226139ec83f73faefe154&v=4)
+
 <div class="WordSection1">
 <p class="MsoNormal" style="text-align: center;" align="center"><strong><span style="font-size: 24.0pt; color: black;">Ampere Altra<sup>TM</sup> Linux Kernel Porting Guide</span></strong></p>
 <p class="MsoNormal">&nbsp;</p>
