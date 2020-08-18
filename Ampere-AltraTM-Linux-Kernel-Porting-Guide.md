@@ -32,7 +32,7 @@
 </tr>
 <tr style="height: 27.85pt;">
 <td style="width: 261.75pt; border-top: none; border-left: solid #F79646 1.0pt; border-bottom: solid #000001 1.0pt; border-right: solid #000001 1.0pt; padding: 0in 5.4pt 0in 4.9pt; height: 27.85pt;" valign="top" width="349">
-<p class="MsoNormal"><a href="https://github.com/AmpereComputing/ampere-centos-kernel"><span class="internetlink"><span style="color: blue;">https://github.com/AmpereComputing/ampere</span></span></a><span class="internetlink"><span style="color: blue;">-al-altra-kernel</span></span></p>
+<p class="MsoNormal"><a href="https://github.com/AmpereComputing/ampere-centos-kernel"><span class="internetlink"><span style="color: blue;">https://github.com/AmpereComputing/ampere-altra-kernel</span></span></a><span class="internetlink"><span style="color: blue;"></p>
 </td>
 <td style="width: 215.95pt; border-top: none; border-left: none; border-bottom: solid #000001 1.0pt; border-right: solid #F79646 1.0pt; padding: 0in 5.4pt 0in 4.9pt; height: 27.85pt;" valign="top" width="288">
 <p class="MsoNormal"><span style="color: black;">Ampere Altra kernel GIT repository- Branch amp-altra-8.0-kernel:</span></p>
@@ -41,7 +41,7 @@
 </tr>
 <tr>
 <td style="width: 261.75pt; border-top: none; border-left: solid #F79646 1.0pt; border-bottom: solid #F79646 1.0pt; border-right: solid #000001 1.0pt; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="349">
-<p class="MsoNormal"><a href="https://github.com/AmpereComputing/ampere-centos-build"><span class="internetlink"><span style="color: blue;">https://github.com/AmpereComputing/ampere-</span></span></a><span class="internetlink"><span style="color: blue;">altra-build</span></span></p>
+<p class="MsoNormal"><a href="https://github.com/AmpereComputing/ampere-centos-build"><span class="internetlink"><span style="color: blue;">https://github.com/AmpereComputing/ampere-altra-build</span></span></a><span class="internetlink"><span style="color: blue;"></p>
 </td>
 <td style="width: 215.95pt; border-top: none; border-left: none; border-bottom: solid #F79646 1.0pt; border-right: solid #F79646 1.0pt; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="288">
 <p class="MsoNormal" style="line-height: 106%;"><span style="color: black;">Ampere Altra kernel RPM compiling GIT repository- Branch ampere-altra-8.0-build: kernel 4.18 RPM&rsquo;s for Ampere Altra</span></p>
@@ -184,7 +184,7 @@
 <p class="MsoNormal"><span style="color: black;">5.3</span></p>
 </td>
 <td style="width: 61.55pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="82">
-<p class="MsoNormal"><span style="color: black;">2daaefd</span><a name="_msoanchor_2"></a><a href="#_msocom_2">[MM2]</a>&nbsp;</p>
+<p class="MsoNormal"><span style="color: black;"> <a href="https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?h=v5.6-rc1&id=edfbcb321faf07ca970e4191abe061deeb7d3788">2daaefd</a> </span><a name="_msoanchor_2"></a><a href="#_msocom_2">[MM2]</a>&nbsp;</p>
 </td>
 <td style="width: 360.85pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="481">
 <p class="MsoNormal"><span style="color: black;">BACKPORT: lib/genalloc: add gen_pool_dma_zalloc() for zeroed DMA allocations</span></p>
