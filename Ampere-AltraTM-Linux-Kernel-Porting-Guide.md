@@ -1,3 +1,4 @@
+
 ![Ampere Computing](https://avatars2.githubusercontent.com/u/34519842?s=400&u=1d29afaac44f477cbb0226139ec83f73faefe154&v=4)
 
 <div class="WordSection1">
@@ -184,7 +185,7 @@
 <p class="MsoNormal"><span style="color: black;">5.3</span></p>
 </td>
 <td style="width: 61.55pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="82">
-<p class="MsoNormal"><span style="color: black;"> <a href="https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?h=v5.6-rc1&id=edfbcb321faf07ca970e4191abe061deeb7d3788">2daaefd</a> </span><a name="_msoanchor_2"></a><a href="#_msocom_2">[MM2]</a>&nbsp;</p>
+<p class="MsoNormal"><span style="color: black;"> <a href="https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?h=v5.6-rc1&id=edfbcb321faf07ca970e4191abe061deeb7d3788">2daaefd</a> </span><a name="_msoanchor_2"></a><a href="#_msocom_2"> [MM2]</a>&nbsp;</p>
 </td>
 <td style="width: 360.85pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="481">
 <p class="MsoNormal"><span style="color: black;">BACKPORT: lib/genalloc: add gen_pool_dma_zalloc() for zeroed DMA allocations</span></p>
@@ -195,7 +196,7 @@
 <p class="MsoNormal"><span style="color: black;">5.3</span></p>
 </td>
 <td style="width: 61.55pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="82">
-<p class="MsoNormal"><span style="color: black;">56ae2a91</span></p>
+<p class="MsoNormal"><span style="color: black;"><a href="https://github.com/AmpereComputing/ampere-centos-kernel/commit/56ae2a91acc17df4b8f72bb4a4480599cebb3710">56ae2a91</a></span></p>
 </td>
 <td style="width: 360.85pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="481">
 <p class="MsoNormal"><span style="color: black;">BACKPORT: USB: use genalloc for USB HCs with local memory</span></p>
@@ -206,7 +207,7 @@
 <p class="MsoNormal"><span style="color: black;">5.3</span></p>
 </td>
 <td style="width: 61.55pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="82">
-<p class="MsoNormal"><span style="color: black;">920eeec8</span></p>
+<p class="MsoNormal"><span style="color: black;"><a href="https://github.com/AmpereComputing/ampere-centos-kernel/commit/920eeec83032a5f9441f64a78b58f0af4dbc92a6">920eeec8</a></span></p>
 </td>
 <td style="width: 360.85pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="481">
 <p class="MsoNormal"><span style="color: black;">BACKPORT: USB: drop HCD_LOCAL_MEM flag</span></p>
@@ -217,7 +218,7 @@
 <p class="MsoNormal"><span style="color: black;">5.3</span></p>
 </td>
 <td style="width: 61.55pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="82">
-<p class="MsoNormal"><span style="color: black;">391bde5</span></p>
+<p class="MsoNormal"><span style="color: black;"><a href="https://github.com/AmpereComputing/ampere-centos-kernel/commit/391bde54ca356e8955051e5cf46e36d4b2ccfdc6">391bde5</a></span></p>
 </td>
 <td style="width: 360.85pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="481">
 <p class="MsoNormal"><span style="color: black;">BACKPORT: usb: don't create dma pools for HCDs with a localmem_pool</span></p>
@@ -228,7 +229,7 @@
 <p class="MsoNormal"><span style="color: black;">5.3</span></p>
 </td>
 <td style="width: 61.55pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="82">
-<p class="MsoNormal"><span style="color: black;">cea1f46</span></p>
+<p class="MsoNormal"><span style="color: black;"><a href="https://github.com/AmpereComputing/ampere-centos-kernel/commit/cea1f46e0fa2f97e49ffc1a396ded09078735b5d">cea1f46</a></span></p>
 </td>
 <td style="width: 360.85pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="481">
 <p class="MsoNormal"><span style="color: black;">BACKPORT: usb: add a hcd_uses_dma helper</span></p>
@@ -292,7 +293,7 @@
 <p class="MsoNormal" style="line-height: 106%;"><span style="color: black;">TBD</span></p>
 </td>
 <td style="width: 57.3pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="76">
-<p class="MsoNormal"><span style="color: black;">e524280</span></p>
+<p class="MsoNormal"><span style="color: black;">fe524280</span></p>
 </td>
 <td style="width: 399.25pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="532">
 <p class="MsoNormal"><span style="color: black;">BACKPORT: WIP: perf/arm-cmn: Add ACPI support</span></p>
