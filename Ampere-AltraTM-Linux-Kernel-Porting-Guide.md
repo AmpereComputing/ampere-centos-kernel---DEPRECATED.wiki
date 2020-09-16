@@ -1,4 +1,5 @@
 
+
 ![Ampere Computing](https://avatars2.githubusercontent.com/u/34519842?s=400&u=1d29afaac44f477cbb0226139ec83f73faefe154&v=4)
 
 <div class="WordSection1">
@@ -665,7 +666,7 @@
 </tbody>
 </table>
 <p class="MsoNormal"><a name="_Toc517697732"></a><a name="_Toc511918954"></a><strong><span style="font-size: 18.0pt; color: black;">&nbsp;</span></strong></p>
-<p class="MsoNormal"><strong><span style="font-size: 18.0pt; color: black;">Configuration</span></strong></p>
+<p class="MsoNormal"><strong><span style="font-size: 18.0pt; color: black;">NUMA</span></strong></p>
 <p class="MsoNormal">&nbsp;</p>
 <p class="MsoNormal"><span style="color: black;">These patches are required to support Ampere Altra SoC. These patches provide optimization for Ampere processors.</span></p>
 <p class="MsoNormal">&nbsp;</p>
@@ -684,17 +685,30 @@
 </tr>
 <tr>
 <td style="width: 53.95pt; border: solid #ED7D31 1.0pt; border-top: none; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="72">
-<p class="MsoNormal" style="line-height: 106%;">TBD</p>
+<p class="MsoNormal" style="line-height: 106%;">5.8 or see below</p>
 </td>
 <td style="width: 55.75pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="74">
-<p class="MsoNormal"><span style="color: black;">7ff12da</span></p>
+<p class="MsoNormal"><span style="color: black;">N/A</span></p>
 </td>
 <td style="width: 375.55pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="501">
-<p class="MsoNormal"><span style="color: black;">BACKPORT: arm64: Kconfig: Enable NODES_SPAN_OTHER_NODES config for NUMA</span></p>
+<p class="MsoNormal"><span style="color: black;"><a href="https://lore.kernel.org/linux-mm/20200429121126.17989-1-rppt@kernel.org/#r">[PATCH v2 00/20] mm: rework free_area_init*() funcitons</a></span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 53.95pt; border: solid #ED7D31 1.0pt; border-top: none; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="72">
+<p class="MsoNormal" style="line-height: 106%;">N/A</p>
+</td>
+<td style="width: 55.75pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="74">
+<p class="MsoNormal"><span style="color: black;"><a href="https://github.com/AmpereComputing/ampere-centos-kernel/commit/9db4e45b79718f96d1541b9bb2b822aa70b72cdd">9db4e45</a></span></p>
+</td>
+<td style="width: 375.55pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="501">
+<p class="MsoNormal"><span style="color: black;">NOUPSTREAM: arm64: Kconfig: Enable NODES_SPAN_OTHER_NODES config for NUMA</span></p>
 </td>
 </tr>
 </tbody>
 </table>
+<p class="MsoNormal"><a name="_Toc517697732"></a><a name="_Toc511918954"></a><strong><span style="font-size: 18.0pt; color: black;">&nbsp;</span></strong></p>
+<p class="MsoNormal"><strong><span style="font-size: 18.0pt; color: black;">COMPILER</span></strong></p>
 <p class="MsoNormal"><span style="color: black;">&nbsp;</span></p>
 <p class="MsoNormal"><span style="color: black;">These patches are required for compilation with the Ampere Ampere compiler (based on GCC: </span><a href="https://www.gnu.org/software/gcc/"><span class="internetlink"><span style="color: blue;">https://www.gnu.org/software/gcc/</span></span></a><span style="color: black;"> ): </span><a href="https://developer.amperecomputing.com/resources/"><span style="color: blue;">https://developer.amperecomputing.com/resources/</span></a><span style="color: black;"> .</span></p>
 <p class="MsoNormal">&nbsp;</p>
