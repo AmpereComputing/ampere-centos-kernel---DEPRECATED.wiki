@@ -1,5 +1,6 @@
 
 
+
 ![Ampere Computing](https://avatars2.githubusercontent.com/u/34519842?s=400&u=1d29afaac44f477cbb0226139ec83f73faefe154&v=4)
 
 <div class="WordSection1">
@@ -183,10 +184,10 @@
 </tr>
 <tr>
 <td style="width: 53.85pt; border: solid #ED7D31 1.0pt; border-top: none; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="72">
-<p class="MsoNormal"><span style="color: black;">5.3</span></p>
+<p class="MsoNormal"><span style="color: black;"><a href="https://github.com/torvalds/linux/commit/da83a722959a82733c3ca60030cc364ca2318c5a">5.3</a></span></p>
 </td>
 <td style="width: 61.55pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="82">
-<p class="MsoNormal"><span style="color: black;"> <a href="https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?h=v5.6-rc1&id=edfbcb321faf07ca970e4191abe061deeb7d3788">2daaefd</a> </span><a name="_msoanchor_2"></a><a href="#_msocom_2"> [MM2]</a>&nbsp;</p>
+<p class="MsoNormal"><span style="color: black;"> <a href="https://github.com/AmpereComputing/ampere-centos-kernel/commit/2daaefd921e0ece2e0b66a17590b06d6ee111d2e">2daaefd</a> </span><a name="_msoanchor_2"></a><a href="#_msocom_2"> [MM2]</a>&nbsp;</p>
 </td>
 <td style="width: 360.85pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="481">
 <p class="MsoNormal"><span style="color: black;">BACKPORT: lib/genalloc: add gen_pool_dma_zalloc() for zeroed DMA allocations</span></p>
@@ -264,15 +265,15 @@
 <p class="MsoNormal"><span style="color: black;">&nbsp;</span></p>
 </td>
 <td style="width: 399.25pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="532">
-<p class="MsoNormal"><strong><span style="color: black;">CMN-600</span></strong></p>
+<p class="MsoNormal"><strong><span style="color: black;"><a href="http://www.linux-arm.org/git?p=linux-rm.git;a=shortlog;h=refs/heads/cmn-dev">CMN-600</a></span></strong></p>
 </td>
 </tr>
 <tr>
 <td style="width: 55.95pt; border: solid #ED7D31 1.0pt; border-top: none; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="75">
-<p class="MsoNormal" style="line-height: 106%;"><span style="color: black;">TBD</span></p>
+<p class="MsoNormal" style="line-height: 106%;"><span style="color: black;"><a href="https://github.com/torvalds/linux/commit/c8fdbbfa981a7bc64acec234620788c97d1f6a88">5.10</a></span></p>
 </td>
 <td style="width: 57.3pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="76">
-<p class="MsoNormal"><span style="color: black;">55bce93</span></p>
+<p class="MsoNormal"><span style="color: black;"><a href="https://github.com/AmpereComputing/ampere-centos-kernel/commit/283833fd390a4e2a5be92fed9308df893655e8e2">283833f</a></span></p>
 </td>
 <td style="width: 399.25pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="532">
 <p class="MsoNormal"><span style="color: black;">BACKPORT: perf: Add Arm CMN-600 DT binding</span></p>
@@ -280,32 +281,32 @@
 </tr>
 <tr>
 <td style="width: 55.95pt; border: solid #ED7D31 1.0pt; border-top: none; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="75">
-<p class="MsoNormal" style="line-height: 106%;"><span style="color: black;">TBD</span></p>
+<p class="MsoNormal" style="line-height: 106%;"><span style="color: black;"><a href="https://github.com/torvalds/linux/commit/bff0380f47e3f6d37b16ea025288f52a6d74f29b">5.10</a></span></p>
 </td>
 <td style="width: 57.3pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="76">
-<p class="MsoNormal"><span style="color: black;">e5d5535</span></p>
+<p class="MsoNormal"><span style="color: black;"><a href="https://github.com/AmpereComputing/ampere-centos-kernel/commit/283833fd390a4e2a5be92fed9308df893655e8e2">283833f</a></span></p>
 </td>
 <td style="width: 399.25pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="532">
-<p class="MsoNormal"><span style="color: black;">BACKPORT: WIP: perf: Add Arm CMN-600 PMU driver</span></p>
+<p class="MsoNormal"><span style="color: black;">BACKPORT: perf: Add Arm CMN-600 PMU driver</span></p>
 </td>
 </tr>
 <tr>
 <td style="width: 55.95pt; border: solid #ED7D31 1.0pt; border-top: none; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="75">
-<p class="MsoNormal" style="line-height: 106%;"><span style="color: black;">TBD</span></p>
+<p class="MsoNormal" style="line-height: 106%;"><span style="color: black;"><a href="https://github.com/torvalds/linux/commit/2b694fc92a34e8c8b774a17266656d72b8cd4429">5.10</a></span></p>
 </td>
 <td style="width: 57.3pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="76">
-<p class="MsoNormal"><span style="color: black;">fe524280</span></p>
+<p class="MsoNormal"><span style="color: black;"><a href="https://github.com/AmpereComputing/ampere-centos-kernel/commit/63fbb8b2f3ea3b39283064d9289debda521663fb">63fbb8b</a></span></p>
 </td>
 <td style="width: 399.25pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="532">
-<p class="MsoNormal"><span style="color: black;">BACKPORT: WIP: perf/arm-cmn: Add ACPI support</span></p>
+<p class="MsoNormal"><span style="color: black;">BACKPORT: perf/arm-cmn: Add ACPI support</span></p>
 </td>
 </tr>
 <tr>
 <td style="width: 55.95pt; border: solid #ED7D31 1.0pt; border-top: none; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="75">
-<p class="MsoNormal" style="line-height: 106%;"><span style="color: black;">TBD</span></p>
+<p class="MsoNormal" style="line-height: 106%;"><span style="color: black;">N/A</span></p>
 </td>
 <td style="width: 57.3pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="76">
-<p class="MsoNormal"><span style="color: black;">d872d48</span></p>
+<p class="MsoNormal"><span style="color: black;"><a href="https://github.com/AmpereComputing/ampere-centos-kernel/commit/55e935bff2c60813382404065237dc25380405ed">d872d48</a></span></p>
 </td>
 <td style="width: 399.25pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="532">
 <p class="MsoNormal"><span style="color: black;">NOUPSTREAM</span><a name="_msoanchor_3"></a><a href="#_msocom_3">[MM3]</a>&nbsp;<span style="color: black;">: centos: defconfig: Add CMN-600 PMU support</span></p>
@@ -316,7 +317,7 @@
 <p class="MsoNormal" style="line-height: 106%;"><span style="color: black;">TBD</span></p>
 </td>
 <td style="width: 57.3pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="76">
-<p class="MsoNormal"><span style="color: black;">19a1b38</span></p>
+<p class="MsoNormal"><span style="color: black;"><a href="https://github.com/AmpereComputing/ampere-centos-kernel/commit/19a1b3868b040d9c444719eccc6ede39e5bd0857">19a1b38</a></span></p>
 </td>
 <td style="width: 399.25pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="532">
 <p class="MsoNormal"><span style="color: black;">Perf: arm-cmn: Allow irq to be shared.</span></p>
@@ -327,7 +328,7 @@
 <p class="MsoNormal" style="line-height: 106%;"><span style="color: black;">TBD</span></p>
 </td>
 <td style="width: 57.3pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="76">
-<p class="MsoNormal"><span style="color: black;">c6f079f</span></p>
+<p class="MsoNormal"><span style="color: black;"><a href="https://github.com/AmpereComputing/ampere-centos-kernel/commit/c6f079fdf9de2e667f78a66a520c0cb055329e34">c6f079f</a></span></p>
 </td>
 <td style="width: 399.25pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="532">
 <p class="MsoNormal"><span style="color: black;">perf: arm_cmn: improve and make it work on 2P.</span></p>
@@ -423,7 +424,7 @@
 </tr>
 <tr>
 <td style="width: 55.95pt; border: solid #ED7D31 1.0pt; border-top: none; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="75">
-<p class="MsoNormal" style="line-height: 106%;"><span style="color: black;">TBD</span></p>
+<p class="MsoNormal" style="line-height: 106%;"><span style="color: black;">N/A</span></p>
 </td>
 <td style="width: 57.3pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="76">
 <p class="MsoNormal"><span style="color: black;">f0bfb65</span></p>
@@ -445,10 +446,10 @@
 </tr>
 <tr>
 <td style="width: 55.95pt; border: solid #ED7D31 1.0pt; border-top: none; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="75">
-<p class="MsoNormal" style="line-height: 106%;"><span style="color: black;">TBD</span></p>
+<p class="MsoNormal" style="line-height: 106%;"><span style="color: black;"><a href="https://github.com/torvalds/linux/blame/3fdd47c3b40ac48e6e6e5904cf24d12e6e073a96/drivers/perf/arm_dsu_pmu.c#L701">TBD</a></span></p>
 </td>
 <td style="width: 57.3pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="76">
-<p class="MsoNormal"><span style="color: black;">c015bb2</span></p>
+<p class="MsoNormal"><span style="color: black;"><a href="https://github.com/AmpereComputing/ampere-centos-kernel/commit/c015bb2eebcb97a2dfbf656f63449807e469e342">c015bb2</a></span></p>
 </td>
 <td style="width: 399.25pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="532">
 <p class="MsoNormal"><span style="color: black;">perf: arm_dsu: Allow IRQ to be shared among devices.</span></p>
@@ -456,21 +457,21 @@
 </tr>
 <tr>
 <td style="width: 55.95pt; border: solid #ED7D31 1.0pt; border-top: none; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="75">
-<p class="MsoNormal" style="line-height: 106%;"><span style="color: black;">TBD</span></p>
+<p class="MsoNormal" style="line-height: 106%;"><span style="color: black;"><a href="https://github.com/torvalds/linux/commit/2b694fc92a34e8c8b774a17266656d72b8cd4429">5.10</a></span></p>
 </td>
 <td style="width: 57.3pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="76">
-<p class="MsoNormal"><span style="color: black;">d5b4ea2</span></p>
+<p class="MsoNormal"><span style="color: black;"><a href="https://github.com/AmpereComputing/ampere-centos-kernel/commit/d5b4ea2737231d334eef3c88adb210a64a0b67ec">d5b4ea2</a></span></p>
 </td>
 <td style="width: 399.25pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="532">
-<p class="MsoNormal"><span style="color: black;">perf: arm_dsu: Support ACPI mode.</span></p>
+<p class="MsoNormal"><span style="color: black;">perf: arm_dsu: Support DSU ACPI devices (perf: arm_dsu: Support ACPI mode.)</span></p>
 </td>
 </tr>
 <tr>
 <td style="width: 55.95pt; border: solid #ED7D31 1.0pt; border-top: none; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="75">
-<p class="MsoNormal" style="line-height: 106%;"><span style="color: black;">TBD</span></p>
+<p class="MsoNormal" style="line-height: 106%;"><span style="color: black;">N/A</span></p>
 </td>
 <td style="width: 57.3pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="76">
-<p class="MsoNormal"><span style="color: black;">63fbb8b</span></p>
+<p class="MsoNormal"><span style="color: black;"><a href="https://github.com/AmpereComputing/ampere-centos-kernel/commit/63fbb8b2f3ea3b39283064d9289debda521663fb">63fbb8b</a></span></p>
 </td>
 <td style="width: 399.25pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="532">
 <p class="MsoNormal"><span style="color: black;">NOUPSTREAM: centos: defconfig: Enable ARM_DSU_PMU support</span></p>
@@ -791,10 +792,10 @@
 </tr>
 <tr>
 <td style="width: .75in; border: solid #ED7D31 1.0pt; border-top: none; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="72">
-<p class="MsoNormal">5.2</p>
+<p class="MsoNormal"><a href="https://github.com/torvalds/linux/commit/582a32e708823e5957fd73ccd78dc4a9e49d21ea">5.0</a></p>
 </td>
 <td style="width: 55.7pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="74">
-<p class="MsoNormal"><span style="color: black;">7baed89</span></p>
+<p class="MsoNormal"><span style="color: black;"><a href="https://github.com/AmpereComputing/ampere-centos-kernel/commit/5db43ffae56bb06283280ddac8d3f9bbe939d2de">5db43ff</a></span></p>
 </td>
 <td style="width: 380.05pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="507">
 <p class="MsoNormal"><span style="color: black;">BACKPORT: efi/arm: Revert "Defer persistent reservations until after paging_init()"</span></p>
@@ -874,7 +875,7 @@
 <p class="MsoNormal">TBD</p>
 </td>
 <td style="width: 55.7pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="74">
-<p class="MsoNormal"><span style="color: black;">0d8dd94</span></p>
+<p class="MsoNormal"><span style="color: black;"> <a > </a><a href="https://github.com/AmpereComputing/ampere-centos-kernel/commit/0d8dd94ec5d2d4aee8a955763ed93a49187b6c77">0d8dd94</a></span></p>
 </td>
 <td style="width: 380.05pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="507">
 <p class="MsoNormal"><span style="color: black;">drivers/pci: Add ecam quirk for Ampere Altra SOC.</span></p>
@@ -1283,7 +1284,7 @@
 <p class="MsoNormal">TBD</p>
 </td>
 <td style="width: 57.35pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="76">
-<p class="MsoNormal">f2e6dee</p>
+<p class="MsoNormal"><a href="https://github.com/AmpereComputing/ampere-centos-kernel/commit/f2e6dee522cc4be9dd094c30dc88273f44d5ffe2">f2e6dee</a></p>
 </td>
 <td style="width: 378.5pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 5.15pt;" valign="top" width="505">
 <p class="MsoNormal">hwmon: Add Ampere Altra HW monitor driver</p>
