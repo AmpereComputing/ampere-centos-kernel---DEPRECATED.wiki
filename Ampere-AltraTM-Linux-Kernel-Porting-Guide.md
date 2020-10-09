@@ -195,7 +195,7 @@
 </tr>
 <tr>
 <td style="width: 53.85pt; border: solid #ED7D31 1.0pt; border-top: none; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="72">
-<p class="MsoNormal"><span style="color: black;">5.3</span></p>
+<p class="MsoNormal"><span style="color: black;"><a href="https://github.com/torvalds/linux/commit/b0310c2f09bbe8aebefb97ed67949a3a7092aca6">5.3</a></span></p>
 </td>
 <td style="width: 61.55pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="82">
 <p class="MsoNormal"><span style="color: black;"><a href="https://github.com/AmpereComputing/ampere-centos-kernel/commit/56ae2a91acc17df4b8f72bb4a4480599cebb3710">56ae2a91</a></span></p>
@@ -206,7 +206,7 @@
 </tr>
 <tr>
 <td style="width: 53.85pt; border: solid #ED7D31 1.0pt; border-top: none; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="72">
-<p class="MsoNormal"><span style="color: black;">5.3</span></p>
+<p class="MsoNormal"><span style="color: black;"><a href="https://github.com/torvalds/linux/commit/2d7a3dc3e24f43504b1f25eae8195e600f4cce8b">5.3</a></span></p>
 </td>
 <td style="width: 61.55pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="82">
 <p class="MsoNormal"><span style="color: black;"><a href="https://github.com/AmpereComputing/ampere-centos-kernel/commit/920eeec83032a5f9441f64a78b58f0af4dbc92a6">920eeec8</a></span></p>
@@ -217,7 +217,7 @@
 </tr>
 <tr>
 <td style="width: 53.85pt; border: solid #ED7D31 1.0pt; border-top: none; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="72">
-<p class="MsoNormal"><span style="color: black;">5.3</span></p>
+<p class="MsoNormal"><span style="color: black;"><a href="https://github.com/torvalds/linux/commit/dd3ecf17ba70a70d2c9ef9ba725281b84f8eef12">5.3</a></span></p>
 </td>
 <td style="width: 61.55pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="82">
 <p class="MsoNormal"><span style="color: black;"><a href="https://github.com/AmpereComputing/ampere-centos-kernel/commit/391bde54ca356e8955051e5cf46e36d4b2ccfdc6">391bde5</a></span></p>
@@ -228,7 +228,7 @@
 </tr>
 <tr>
 <td style="width: 53.85pt; border: solid #ED7D31 1.0pt; border-top: none; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="72">
-<p class="MsoNormal"><span style="color: black;">5.3</span></p>
+<p class="MsoNormal"><span style="color: black;"><a href="https://github.com/torvalds/linux/commit/edfbcb321faf07ca970e4191abe061deeb7d3788">5.3</a></span></p>
 </td>
 <td style="width: 61.55pt; border-top: none; border-left: none; border-bottom: solid #ED7D31 1.0pt; border-right: solid #ED7D31 1.0pt; padding: 0in 5.4pt 0in 4.9pt;" valign="top" width="82">
 <p class="MsoNormal"><span style="color: black;"><a href="https://github.com/AmpereComputing/ampere-centos-kernel/commit/cea1f46e0fa2f97e49ffc1a396ded09078735b5d">cea1f46</a></span></p>
