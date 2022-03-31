@@ -76,7 +76,7 @@ This patch is required to fix a kernel crash:
 
 These patches are required to expose side channel vulnerability mitigation visibility to sysfs:
 
-<table><tbody><tr><td>Accepted Kernel</td><td>Hash Tag</td><td>Subject</td></tr><tr><td><a href="https://github.com/torvalds/linux/commit/1b3ccf4be0e7be8c4bd8522066b6cbc92591e912">5.2</a></td><td><a href="https://github.com/AmpereComputing/ampere-centos-kernel/commit/b6f5d5c28b447042c0d3d773759d349787e3f02c">b6f5d5c</a></td><td>BACKPORT: arm64: add sysfs vulnerability show for meltdown</td></tr><tr><td><a href="https://github.com/torvalds/linux/commit/3891ebccace188af075ce143d8b072b65e90f695">5.2</a></td><td><a href="https://github.com/AmpereComputing/ampere-centos-kernel/commit/be1dbd0302749cb4a21507055127ea183ebe3c1d">be1dbd0</a></td><td>BACKPORT: arm64: Add sysfs vulnerability show for spectre-v1</td></tr><tr><td><a href="https://github.com/torvalds/linux/commit/73f38166095947f3b86b02fbed6bd592223a7ac8">N/A (5.2)</a></td><td><a href="https://github.com/AmpereComputing/ampere-centos-kernel/commit/9d345e49a17c07f6ee52afc75777d53f7fc6312a">9d345e4</a></td><td>NOUPSTREAM: VARIANT 2: arm64: add vulnerability show for retpoline spectre-v2 <a href="#_msocom_5">[MM5]</a>&nbsp;</td></tr></tbody></table>
+<table><tbody><tr><td>Accepted Kernel</td><td>Hash Tag</td><td>Subject</td></tr><tr><td><a href="https://github.com/torvalds/linux/commit/1b3ccf4be0e7be8c4bd8522066b6cbc92591e912">5.2</a></td><td><a href="https://github.com/AmpereComputing/ampere-centos-kernel/commit/b6f5d5c28b447042c0d3d773759d349787e3f02c">b6f5d5c</a></td><td>BACKPORT: arm64: add sysfs vulnerability show for meltdown</td></tr><tr><td><a href="https://github.com/torvalds/linux/commit/3891ebccace188af075ce143d8b072b65e90f695">5.2</a></td><td><a href="https://github.com/AmpereComputing/ampere-centos-kernel/commit/be1dbd0302749cb4a21507055127ea183ebe3c1d">be1dbd0</a></td><td>BACKPORT: arm64: Add sysfs vulnerability show for spectre-v1</td></tr><tr><td><a href="https://github.com/torvalds/linux/commit/73f38166095947f3b86b02fbed6bd592223a7ac8">N/A (5.2)</a></td><td><a href="https://github.com/AmpereComputing/ampere-centos-kernel/commit/9d345e49a17c07f6ee52afc75777d53f7fc6312a">9d345e4</a></td><td>NOUPSTREAM: VARIANT 2: arm64: add vulnerability show for retpoline spectre-v2 &nbsp;</td></tr></tbody></table>
 
 This patch is required to fix PCI ECAM reading:
 
@@ -86,7 +86,7 @@ This patch is required to fix soft lockup during heavy stress test:
 
 <table><tbody><tr><td>Accepted Kernel</td><td>Hash Tag</td><td>Subject</td></tr><tr><td><a href="https://github.com/torvalds/linux/commit/ac7b34218a0021bafd1d4c11c54217b930f516b0">5.8</a></td><td><a href="https://github.com/AmpereComputing/ampere-centos-kernel/commit/d6f5dfc8aaefa8e13b03f47d44590bef4460a7d9">d6f5dfc</a></td><td>BACKPORT: Split the old READ_IMPLIES_EXEC workaround from executable.</td></tr></tbody></table>
 
-**Crypto**[\[MM6\]](#_msocom_6)
+**Crypto**
 
 These patches are required to fix kernel crashes during LTP testing:
 
