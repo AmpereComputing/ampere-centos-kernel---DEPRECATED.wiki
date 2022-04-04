@@ -65,7 +65,7 @@ These patches provide multi-socket optimization:
 
 **COMPILER**
 
-GCC version 9 fully supports Ampere Altra™ SoCs. [[GCC 9 Release Series - GNU Project](https://gcc.gnu.org/gcc-9/)] 
+Ampere Altra™ is supported by GCC compiler version 9 or newer. [[GCC 9 Release Series - GNU Project](https://gcc.gnu.org/gcc-9/)] 
 <!---
 <table><tbody><tr><td>Accepted Kernel</td><td>Hash Tag</td><td>Subject</td></tr><tr><td>N/A</td><td><a href="https://github.com/AmpereComputing/ampere-centos-kernel/commit/f9311e44e6802a190d0d50c0a800b58e04ba6764">f9311e4</a></td><td>NOUPSTREAM: scripts: Fix compilation error when using Ampere native toolchain</td></tr><tr><td>N/A</td><td><a href="https://github.com/AmpereComputing/ampere-centos-kernel/commit/0b311584ebfb3d8f9f2f629d798961f94efb0fa6">0b31158</a></td><td>NOUPSTREAM: Workaround Ampere gcc issue with loop-optimization when building perf</td></tr></tbody></table>
 --->
